@@ -1,0 +1,66 @@
+[
+  {
+    "group": "Introdução",
+    "pages": [
+      {
+        "slug": "index",
+        "label": "Visão geral"
+      }
+    ]
+  },
+  {
+    "group": "Projetos",
+    "pages": [
+      {
+        "slug": "propcraft",
+        "label": "PropCraft · Props"
+      },
+      {
+        "slug": "polycraft",
+        "label": "PolyCraft · Arquitetura"
+      },
+      {
+        "slug": "flora-gen",
+        "label": "FloraGen · Vegetação"
+      },
+      {
+        "slug": "charscraft",
+        "label": "CharsCraft · Personagens"
+      }
+    ]
+  },
+  {
+    "group": "Pesquisa transversal",
+    "pages": [
+      {
+        "slug": "geometry",
+        "label": "Geometria e algoritmos"
+      },
+      {
+        "slug": "materials",
+        "label": "GLSL e materiais"
+      },
+      {
+        "slug": "water",
+        "label": "Água e ambientes"
+      },
+      {
+        "slug": "quality",
+        "label": "Qualidade e exportação"
+      }
+    ]
+  },
+  {
+    "group": "Evolução",
+    "pages": [
+      {
+        "slug": "roadmap",
+        "label": "Craft Core e roadmap"
+      },
+      {
+        "slug": "references",
+        "label": "Fontes e estudos"
+      }
+    ]
+  }
+]

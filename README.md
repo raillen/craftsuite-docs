@@ -1,3 +1,26 @@
 # CraftSuite Docs
 
-Base de conhecimento técnica e evolutiva para PropCraft, PolyCraft, FloraGen e CharsCraft. A pesquisa é mantida em Markdown; o site estático será gerado a partir dos mesmos arquivos.
+Documentação técnica viva para PropCraft, PolyCraft, FloraGen e CharsCraft, com foco em geração procedural 3D e leitura por agentes.
+
+- [Índice da pesquisa](research/index.md)
+- [PropCraft](research/propcraft.md) · [PolyCraft](research/polycraft.md) · [FloraGen](research/flora-gen.md) · [CharsCraft](research/charscraft.md)
+- [GLSL e materiais](research/materials.md) · [Geometria](research/geometry.md) · [Água e ambientes](research/water.md) · [Qualidade](research/quality.md) · [Roadmap](research/roadmap.md) · [Fontes](research/references.md)
+
+## Executar
+
+Python 3.11 ou superior:
+
+    python -m pip install -r requirements.txt
+    python scripts/build.py
+    python -m unittest discover -s tests
+    python -m http.server 8000 --directory dist
+
+Abra http://localhost:8000. O HTML é completo sem JavaScript, com sidebar, índice de seções e download do Markdown de cada página. O build também gera llms.txt, llms-full.txt, manifest.json e sitemap.xml. Nenhuma API ou CDN é necessária em runtime.
+
+## Publicação
+
+Em Settings → Pages → Build and deployment → Source, selecione GitHub Actions. O workflow pages.yml gera o site, roda testes e publica a branch main. URL esperada após deploy bem-sucedido: https://raillen.github.io/craftsuite-docs/ . Não é uma afirmação de que Pages está habilitado.
+
+## Manutenção
+
+Edite research/*.md, acrescente figuras locais em research/assets/ e registre no CHANGELOG.md. Para nova página, adicione a entrada em navigation.json. O Markdown é a fonte de verdade; não editar dist manualmente. Consulte AGENTS.md. Documentos são pesquisa e propostas, não garantias de implementação ou desempenho. Links de projetos privados exigem acesso. Não publicar código privado, screenshots sem autorização ou material de terceiros sem licença.

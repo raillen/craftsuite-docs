@@ -1,0 +1,22 @@
+# AGENTS.md — CraftSuite Docs
+
+## Propósito
+
+Base pública de pesquisa técnica para apoiar agentes e desenvolvedores. Leia research/index.md, depois o documento do projeto alvo e research/roadmap.md, research/quality.md e research/references.md. No site publicado, use llms.txt para localizar Markdown e llms-full.txt para contexto completo.
+
+## Regras
+
+1. Markdown em research/ é a fonte canônica. Não duplicar texto em HTML manual; não editar dist.
+2. Preserve IDs de tarefas, links relativos, títulos estáveis e histórico. Adicione páginas ao navigation.json.
+3. Distinguir estado observado (snapshot + URL), proposta, hipótese, implementação e resultado validado. Não inventar benchmarks, licenças ou screenshots.
+4. Para cada fonte: URL primária, descrição, técnica, aplicabilidade, stack, licença confirmada ou pendente, limitações. Fixar commit/tag quando possível.
+5. Cada experimento precisa de ID, projeto, baseline, passos, seed, métricas, riscos e aceite verificável. Atualizar o roadmap após evidência.
+6. Não publicar código privado, tokens, dados pessoais ou assets de terceiros sem autorização. Links privados podem exigir login.
+7. Não fazer mudanças nos projetos irmãos como efeito colateral de uma alteração documental; seguir AGENTS.md do repositório alvo.
+8. Texto deve ser compreensível sem imagem, gráficos com dados em tabelas, SVGs originais com descrição, referências visuais externas em links com atribuição.
+9. HTML estático sem scripts obrigatórios, sem CDN, links de Markdown, navegação por teclado, responsividade, semântico e com contraste.
+10. Execute python scripts/build.py e python -m unittest discover -s tests; reporte resultados reais e atualize CHANGELOG.md.
+
+## Modelo de nova pesquisa
+
+Título; data/revisão; projeto; status; evidência; objetivo; algoritmo; fontes; aplicação no código; alternativas; licença/riscos; experimento; critérios; resultados ou pendências. Use português e termos técnicos originais quando úteis.

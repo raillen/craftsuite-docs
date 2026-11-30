@@ -1,0 +1,35 @@
+# CraftSuite Docs
+
+Base viva de pesquisa em geração procedural de assets 3D para jogos, arte e agentes de código. Revisão inicial: 30/11/2026.
+
+## Comece por aqui
+
+| Projeto | Escopo | Diagnóstico inicial |
+|---|---|---|
+| [PropCraft](propcraft.md) | Objetos e mobiliário | Fundação planejada, sem aplicação no snapshot |
+| [PolyCraft](polycraft.md) | Edifícios e arquitetura | Geradores modulares, encaixes e materiais |
+| [FloraGen](flora-gen.md) | Vegetação | Árvores V1–V10, arbustos, LOD e materiais |
+| [CharsCraft](charscraft.md) | Personagens | Anatomia, roupas, cabelo, rig e animação |
+
+## Pesquisa transversal
+
+- [Geometria e algoritmos](geometry.md): primitivas, CSG, SDF, sweeps, topologia e LOD.
+- [GLSL e materiais](materials.md): noise, PBR, baking e shaders.
+- [Água e ambientes](water.md): ondas, fluidos, terrenos, atmosfera.
+- [Exportação, arte e qualidade](quality.md): validação, interoperabilidade, performance e regressão visual.
+- [Arquitetura compartilhada e roadmap](roadmap.md): contratos, decisões, experimentos e prioridades.
+- [Catálogo de fontes](references.md): repositórios, artigos, demos e licenciamento.
+
+![Pipeline conceitual CraftSuite](assets/pipeline.svg)
+
+## Princípios
+
+Qualidade começa na silhueta, continua na topologia, nos materiais e na coerência semântica e termina na exportação. A seed deve reproduzir uma receita na mesma versão do gerador; não prometer compatibilidade entre versões sem testes. Distinguir geração de malha de shaders de aparência, e prévia de asset exportável.
+
+## Como usar esta base
+
+Os documentos são recomendações de pesquisa, não declarações de que as funcionalidades foram implementadas. Cada experimento precisa de evidência visual, testes, comparação de orçamento e revisão de licença. Os snapshots são históricos; consulte o código atual antes de executar mudanças. Agentes podem usar [llms.txt](llms.txt), [conteúdo integral](llms-full.txt) e os arquivos Markdown diretamente. A documentação pública não contém cópias de código privado. Links a repositórios privados requerem autorização.
+
+## Limites
+
+Análise anterior baseada em README, árvore de arquivos e inspeção seletiva de código. Não houve compilação, auditoria completa de licenças ou avaliação visual em execução. Diagramas são originais e esquemáticos; não são resultados renderizados. Referências externas são pontos de partida, não dependências aprovadas.
