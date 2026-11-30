@@ -248,6 +248,39 @@
     ]
   },
   {
+    "group": "v1.0 · Referências executáveis e evidências",
+    "pages": [
+      {
+        "slug": "release-1",
+        "label": "Consolidação v1.0"
+      },
+      {
+        "slug": "shader-library",
+        "label": "Biblioteca GLSL e mapas"
+      },
+      {
+        "slug": "visual-atlas",
+        "label": "Atlas e GLBs de referência"
+      },
+      {
+        "slug": "generator-contracts",
+        "label": "Schemas por gerador"
+      },
+      {
+        "slug": "reference-kernel",
+        "label": "Núcleo executável"
+      },
+      {
+        "slug": "product-evidence",
+        "label": "Evidências dos produtos"
+      },
+      {
+        "slug": "export-evidence",
+        "label": "Validação GLB e round-trip"
+      }
+    ]
+  },
+  {
     "group": "Evolução",
     "pages": [
       {

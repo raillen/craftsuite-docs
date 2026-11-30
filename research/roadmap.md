@@ -64,3 +64,7 @@ O [backlog de documentação](documentation-backlog.md) acompanha lacunas de pes
 ## Integração v0.9
 
 [Contratos](integration-contracts.md) · [Composição](integration-scenes.md) · [API/MCP](agent-api.md) · [Playbook](agent-workflow.md). O [backlog editorial](documentation-backlog.md) separa cobertura da documentação de execução dos produtos. Nenhum servidor MCP ou integração foi implantado por esta revisão.
+
+## Marco v1.0
+
+[Consolidação](release-1.md) e [contratos por gerador](generator-contracts.md) atualizam o plano com diferenças reais; [evidência](product-evidence.md) registra baselines. A existência de um MCP no PolyCraft significa que a evolução deve partir da interface vigente, não duplicá-la. As propostas restantes continuam no [backlog](documentation-backlog.md).

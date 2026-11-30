@@ -11,25 +11,62 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install -r requirements.txt
-      - run: python scripts/build.py
-      - run: python -m unittest discover -s tests
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/theme.test.cjs tests/reference.test.mjs
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/build.py
+      - run: python -m unittest discover -s tests
+      - run: node --test tests/theme.test.cjs tests/reference.test.mjs tests/mesh.test.mjs
       - name: Compile and link reference GLSL shaders
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y glslang-tools
           glslangValidator -l research/assets/shaders/fullscreen.vert research/assets/shaders/tile.frag
+          glslangValidator -l research/assets/shaders/fullscreen.vert research/assets/shaders/material.frag
       - name: Measure CPU reference microbenchmarks
         run: |
           node scripts/benchmark.mjs > dist/assets/reference-benchmark.json
           cat dist/assets/reference-benchmark.json
+      - name: Install independent validators
+        run: npm install --prefix .validation --no-package-lock --no-save --ignore-scripts gltf-validator@2.0.0-dev.3.10 three@0.180.0 playwright@1.51.1
+      - name: Validate GLB and independent loader
+        run: node scripts/validate-glb.mjs
+      - name: Browser and WebGL2 material atlas
+        run: |
+          node .validation/node_modules/playwright/cli.js install --with-deps chromium
+          python -m http.server 8000 --bind 127.0.0.1 --directory dist > /tmp/craftsuite-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/index.html >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/browser-check.mjs
+      - name: Checkout pinned PolyCraft baseline
+        if: github.event_name != 'pull_request'
+        uses: actions/checkout@v4
+        with:
+          repository: raillen/polycraft
+          ref: ffbc7a37f2d421464de44cc5b16eb3f678d26e4b
+          path: baseline/polycraft
+          persist-credentials: false
+      - name: Checkout pinned FloraGen baseline
+        if: github.event_name != 'pull_request'
+        uses: actions/checkout@v4
+        with:
+          repository: raillen/flora-gen
+          ref: d3fbaed9d783c56a48e49c01baf1c0f5cd658b54
+          path: baseline/flora-gen
+          persist-credentials: false
+      - name: Record pinned product baselines
+        if: github.event_name != 'pull_request'
+        run: node scripts/product-baseline.mjs
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

@@ -32,3 +32,7 @@ Atualize research/documentation-backlog.md e CHANGELOG.md a cada revisão. A res
 ## v0.4–v0.9
 
 Materiais: material-catalog; estilos: art-direction; modelos: spec-props/spec-buildings/spec-flora/spec-characters; backend: gpu-architecture; testes: validation-suite; integração: integration-contracts/integration-scenes/agent-api/agent-workflow. Use pacotes de contexto por projeto no llms.txt ou manifest project-bundles.json. Schemas em research/assets/contracts são propostos, não API ativa; validar exemplos e não chamar operações inexistentes. Demos são CPU e não produtos. Ao modificar código de referência rode node --test tests/theme.test.cjs tests/reference.test.mjs; compile os shaders offline com glslangValidator e informe limitações. Não publicar benchmarks inventados.
+
+## v1.0 — evidência e compatibilidade
+
+Ler release-1, generator-contracts, product-evidence, shader-library, reference-kernel e export-evidence. Node 22 é requerido para build de fixtures. Execute também tests/mesh.test.mjs. Nunca tratar schemas de pesquisa como APIs nativas; seed, versionamento, estilo, rotação e Three.js diferem. Relatórios CI distinguem fixtures sintéticas de produtos e estados not-run/blocked/failed. Preserve os commits de baseline; não executar código de outros repositórios não autorizado nem publicar logs sensíveis. Light Mode e tabela permanente preservados.

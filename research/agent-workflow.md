@@ -47,3 +47,7 @@ Se não tiver acesso, declarar blocked; não inventar paths, commits ou métrica
 ## Documentação incremental
 
 Atualizar página específica e [backlog editorial](documentation-backlog.md), manter IDs, referenciar fonte original e distinguir proposta/implementação/teste. Revisão de site não autoriza mudanças nos quatro produtos. Recurso [API/MCP](agent-api.md) é desenho, não tool atualmente conectado.
+
+## Atualização v1.0
+
+Antes de implementar, consulte [contratos por gerador](generator-contracts.md) e [evidências dos produtos](product-evidence.md). Não presumir que o envelope de pesquisa corresponde ao formato nativo. [Referências executáveis](reference-kernel.md) são didáticas e limitadas.

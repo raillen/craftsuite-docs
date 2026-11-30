@@ -43,3 +43,7 @@ Usar [glTF Validator](https://github.com/KhronosGroup/glTF-Validator) e [Khronos
 ## Limites
 
 Não houve execução dos quatro repositórios irmãos, medição de GPU ou avaliação artística humana nesta edição. Não marcar DOC-14/16 concluídos com base em testes de referência.
+
+## v1.0
+
+[Núcleo executável](reference-kernel.md) · [Exportação](export-evidence.md) · [Evidências dos produtos](product-evidence.md). Testes Node de malha, schemas de pesquisa, compilação GLSL, Khronos Validator, loader independente e Chromium são adicionais; não equivalem à execução de todos os geradores.

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "FloraGen tree research subset (not complete native TreeRecipe)",
+  "properties": {
+    "generatorId": {
+      "const": "deciduous-tree"
+    },
+    "generatorVersion": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "seed": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "\\S"
+    },
+    "lod": {
+      "enum": [
+        0,
+        1,
+        2
+      ]
+    },
+    "species": {
+      "enum": [
+        "oak",
+        "willow",
+        "maple",
+        "birch"
+      ]
+    },
+    "season": {
+      "enum": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    "age": {
+      "enum": [
+        "young",
+        "adult",
+        "old"
+      ]
+    },
+    "health": {
+      "enum": [
+        "healthy",
+        "dry",
+        "dead"
+      ]
+    }
+  },
+  "required": [
+    "generatorId",
+    "generatorVersion",
+    "seed",
+    "lod",
+    "species",
+    "season",
+    "age",
+    "health"
+  ]
+}

@@ -95,3 +95,7 @@ Verificação de licença e teste de integração continuam pendentes por depend
 - [JSON Schema 2020-12](https://json-schema.org/draft/2020-12/schema), [RFC 8785](https://www.rfc-editor.org/rfc/rfc8785), [MCP specification](https://modelcontextprotocol.io/specification/), [MCP TypeScript SDK](https://ts.sdk.modelcontextprotocol.io/): contratos e ferramentas.
 
 Ver [catálogo](material-catalog.md), [arte](art-direction.md), [backend](gpu-architecture.md) e [integração](integration-contracts.md). Referências não equivalem a dependências aprovadas; links e licenças externas não foram integralmente auditados.
+
+## Fontes v1.0
+
+[glTF Validator](https://github.com/KhronosGroup/glTF-Validator) · [Node package/API](https://github.com/KhronosGroup/glTF-Validator/blob/main/node/README.md) · [glTF 2.0](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) · [Three GLTFLoader](https://threejs.org/docs/pages/GLTFLoader.html) · [Playwright](https://github.com/microsoft/playwright). Versões de validação fixadas no workflow; dependências e licenças transitivas ainda precisam de auditoria. [Fontes de contratos fixadas](generator-contracts.md) e [logs de origem](product-evidence.md).

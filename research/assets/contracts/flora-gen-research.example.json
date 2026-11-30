@@ -1,0 +1,10 @@
+{
+  "generatorId": "deciduous-tree",
+  "generatorVersion": 10,
+  "seed": "research-oak",
+  "lod": 0,
+  "species": "oak",
+  "season": "summer",
+  "age": "adult",
+  "health": "healthy"
+}

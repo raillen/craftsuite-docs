@@ -67,3 +67,7 @@ PropCraft usa material por peça (fibra, borda, contato); PolyCraft por fachada,
 ## Navegação
 
 [Madeiras, pedra e construção](materials-surfaces.md) · [Metais, pintura, plástico e transparência](materials-hard.md) · [Tecidos, pele, cabelo e vegetação](materials-organic.md) · [Receitas e portabilidade](materials-recipes.md).
+
+## Biblioteca v1.0
+
+[Shader e laboratório WebGL2](shader-library.md) oferece 32 presets sobre 12 campos de referência, sem substituir baking PBR real. [Mapas calculados](assets/materials/maps/index.html).

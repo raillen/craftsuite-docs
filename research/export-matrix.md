@@ -50,3 +50,7 @@ Não declarar suporte por engine sem versão, plugin e teste real. Para cada fix
 7. Registrar fallback e avisos, não descartar diferenças silenciosamente.
 
 [glTF Transform](https://gltf-transform.dev/) para pipeline, [Basis Universal](https://github.com/BinomialLLC/basis_universal), [KTX Software](https://github.com/KhronosGroup/KTX-Software). Ver [validação executável](validation-suite.md).
+
+## v1.0 — evidência independente
+
+[Validação GLB](export-evidence.md): fixtures estáticas sintéticas com Khronos e Three.js; engines adicionais e assets reais permanecem pendentes.

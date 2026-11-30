@@ -1,0 +1,418 @@
+[
+  {
+    "id": "MAT-WOOD-OAK",
+    "family": 0,
+    "label": "Carvalho",
+    "paletteSRGB": [
+      "#ad8256",
+      "#65462e"
+    ],
+    "roughness": 0.58,
+    "metallic": 0,
+    "heightMeters": 0.0002,
+    "cells": 8
+  },
+  {
+    "id": "MAT-WOOD-PINE",
+    "family": 0,
+    "label": "Pinho",
+    "paletteSRGB": [
+      "#d8b37d",
+      "#9c7043"
+    ],
+    "roughness": 0.5,
+    "metallic": 0,
+    "heightMeters": 0.0002,
+    "cells": 6
+  },
+  {
+    "id": "MAT-WOOD-WALNUT",
+    "family": 0,
+    "label": "Nogueira",
+    "paletteSRGB": [
+      "#76503a",
+      "#38291f"
+    ],
+    "roughness": 0.48,
+    "metallic": 0,
+    "heightMeters": 0.0002,
+    "cells": 9
+  },
+  {
+    "id": "MAT-WOOD-BAMBOO",
+    "family": 0,
+    "label": "Bambu",
+    "paletteSRGB": [
+      "#a6a765",
+      "#6d7941"
+    ],
+    "roughness": 0.55,
+    "metallic": 0,
+    "heightMeters": 0.0003,
+    "cells": 4
+  },
+  {
+    "id": "MAT-BARK",
+    "family": 0,
+    "label": "Casca",
+    "paletteSRGB": [
+      "#705747",
+      "#3f352f"
+    ],
+    "roughness": 0.85,
+    "metallic": 0,
+    "heightMeters": 0.002,
+    "cells": 9
+  },
+  {
+    "id": "MAT-STONE-GRANITE",
+    "family": 1,
+    "label": "Granito",
+    "paletteSRGB": [
+      "#a5a5a1",
+      "#555e63"
+    ],
+    "roughness": 0.65,
+    "metallic": 0,
+    "heightMeters": 0.0005,
+    "cells": 18
+  },
+  {
+    "id": "MAT-STONE-MARBLE",
+    "family": 2,
+    "label": "Mármore",
+    "paletteSRGB": [
+      "#ddd8d1",
+      "#776b83"
+    ],
+    "roughness": 0.34,
+    "metallic": 0,
+    "heightMeters": 0.0001,
+    "cells": 5
+  },
+  {
+    "id": "MAT-STONE-SAND",
+    "family": 1,
+    "label": "Arenito",
+    "paletteSRGB": [
+      "#c4a879",
+      "#987c5d"
+    ],
+    "roughness": 0.78,
+    "metallic": 0,
+    "heightMeters": 0.0005,
+    "cells": 9
+  },
+  {
+    "id": "MAT-STONE-SLATE",
+    "family": 2,
+    "label": "Ardósia",
+    "paletteSRGB": [
+      "#79838b",
+      "#424951"
+    ],
+    "roughness": 0.68,
+    "metallic": 0,
+    "heightMeters": 0.001,
+    "cells": 10
+  },
+  {
+    "id": "MAT-CONCRETE",
+    "family": 1,
+    "label": "Concreto",
+    "paletteSRGB": [
+      "#b1b1a8",
+      "#6e706b"
+    ],
+    "roughness": 0.8,
+    "metallic": 0,
+    "heightMeters": 0.0005,
+    "cells": 16
+  },
+  {
+    "id": "MAT-BRICK",
+    "family": 3,
+    "label": "Tijolo",
+    "paletteSRGB": [
+      "#b86e53",
+      "#d4c4ad"
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "heightMeters": 0.003,
+    "cells": 8
+  },
+  {
+    "id": "MAT-TILE",
+    "family": 3,
+    "label": "Cerâmica",
+    "paletteSRGB": [
+      "#8eaaa9",
+      "#d4c4ad"
+    ],
+    "roughness": 0.35,
+    "metallic": 0,
+    "heightMeters": 0.001,
+    "cells": 6
+  },
+  {
+    "id": "MAT-PLASTER",
+    "family": 1,
+    "label": "Reboco",
+    "paletteSRGB": [
+      "#e0d7c7",
+      "#b3aa99"
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "heightMeters": 0.0003,
+    "cells": 20
+  },
+  {
+    "id": "MAT-STEEL",
+    "family": 4,
+    "label": "Aço",
+    "paletteSRGB": [
+      "#b6bec5",
+      "#727c84"
+    ],
+    "roughness": 0.4,
+    "metallic": 1,
+    "heightMeters": 0.00003,
+    "cells": 12
+  },
+  {
+    "id": "MAT-RUST",
+    "family": 5,
+    "label": "Ferro oxidado",
+    "paletteSRGB": [
+      "#a7acb1",
+      "#98542c"
+    ],
+    "roughness": 0.5,
+    "metallic": 1,
+    "heightMeters": 0.0004,
+    "cells": 8
+  },
+  {
+    "id": "MAT-COPPER",
+    "family": 4,
+    "label": "Cobre",
+    "paletteSRGB": [
+      "#c58a64",
+      "#8b553b"
+    ],
+    "roughness": 0.38,
+    "metallic": 1,
+    "heightMeters": 0.00004,
+    "cells": 10
+  },
+  {
+    "id": "MAT-PAINT",
+    "family": 5,
+    "label": "Pintura desgastada",
+    "paletteSRGB": [
+      "#537d92",
+      "#9b9da0"
+    ],
+    "roughness": 0.6,
+    "metallic": 0,
+    "heightMeters": 0.0002,
+    "cells": 8
+  },
+  {
+    "id": "MAT-PLASTIC",
+    "family": 1,
+    "label": "Plástico",
+    "paletteSRGB": [
+      "#637f94",
+      "#506477"
+    ],
+    "roughness": 0.52,
+    "metallic": 0,
+    "heightMeters": 0.00002,
+    "cells": 22
+  },
+  {
+    "id": "MAT-RUBBER",
+    "family": 3,
+    "label": "Borracha",
+    "paletteSRGB": [
+      "#535557",
+      "#303234"
+    ],
+    "roughness": 0.85,
+    "metallic": 0,
+    "heightMeters": 0.0003,
+    "cells": 16
+  },
+  {
+    "id": "MAT-FABRIC-LINEN",
+    "family": 6,
+    "label": "Linho",
+    "paletteSRGB": [
+      "#c4b5a0",
+      "#94836c"
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "heightMeters": 0.0002,
+    "cells": 32
+  },
+  {
+    "id": "MAT-FABRIC-DENIM",
+    "family": 6,
+    "label": "Jeans",
+    "paletteSRGB": [
+      "#54758e",
+      "#91a9bd"
+    ],
+    "roughness": 0.78,
+    "metallic": 0,
+    "heightMeters": 0.0002,
+    "cells": 32
+  },
+  {
+    "id": "MAT-FABRIC-VELVET",
+    "family": 6,
+    "label": "Veludo",
+    "paletteSRGB": [
+      "#8e6577",
+      "#69485c"
+    ],
+    "roughness": 0.68,
+    "metallic": 0,
+    "heightMeters": 0.00008,
+    "cells": 24
+  },
+  {
+    "id": "MAT-LEATHER",
+    "family": 1,
+    "label": "Couro",
+    "paletteSRGB": [
+      "#8e6049",
+      "#634132"
+    ],
+    "roughness": 0.62,
+    "metallic": 0,
+    "heightMeters": 0.00015,
+    "cells": 24
+  },
+  {
+    "id": "MAT-SKIN",
+    "family": 7,
+    "label": "Pele (preset ilustrativo)",
+    "paletteSRGB": [
+      "#c89275",
+      "#a66d60"
+    ],
+    "roughness": 0.5,
+    "metallic": 0,
+    "heightMeters": 0.00003,
+    "cells": 12
+  },
+  {
+    "id": "MAT-HAIR",
+    "family": 8,
+    "label": "Cabelo",
+    "paletteSRGB": [
+      "#79553d",
+      "#b4865d"
+    ],
+    "roughness": 0.4,
+    "metallic": 0,
+    "heightMeters": 0.00008,
+    "cells": 16
+  },
+  {
+    "id": "MAT-LEAF",
+    "family": 9,
+    "label": "Folha",
+    "paletteSRGB": [
+      "#789653",
+      "#416337"
+    ],
+    "roughness": 0.58,
+    "metallic": 0,
+    "heightMeters": 0.0003,
+    "cells": 8
+  },
+  {
+    "id": "MAT-PETAL",
+    "family": 9,
+    "label": "Pétala",
+    "paletteSRGB": [
+      "#d28da0",
+      "#a55f79"
+    ],
+    "roughness": 0.63,
+    "metallic": 0,
+    "heightMeters": 0.0001,
+    "cells": 8
+  },
+  {
+    "id": "MAT-MOSS",
+    "family": 1,
+    "label": "Musgo",
+    "paletteSRGB": [
+      "#73905c",
+      "#405d39"
+    ],
+    "roughness": 0.87,
+    "metallic": 0,
+    "heightMeters": 0.001,
+    "cells": 20
+  },
+  {
+    "id": "MAT-GLASS",
+    "family": 10,
+    "label": "Vidro (campo de referência)",
+    "paletteSRGB": [
+      "#d1e1df",
+      "#a1b8bb"
+    ],
+    "roughness": 0.12,
+    "metallic": 0,
+    "heightMeters": 0,
+    "cells": 8
+  },
+  {
+    "id": "MAT-ICE",
+    "family": 2,
+    "label": "Gelo",
+    "paletteSRGB": [
+      "#c3e4ed",
+      "#7bacc1"
+    ],
+    "roughness": 0.23,
+    "metallic": 0,
+    "heightMeters": 0.0001,
+    "cells": 8
+  },
+  {
+    "id": "MAT-WATER",
+    "family": 11,
+    "label": "Água (campo de referência)",
+    "paletteSRGB": [
+      "#87c5d8",
+      "#397a9b"
+    ],
+    "roughness": 0.15,
+    "metallic": 0,
+    "heightMeters": 0.001,
+    "cells": 8
+  },
+  {
+    "id": "MAT-CLAY",
+    "family": 7,
+    "label": "Clay",
+    "paletteSRGB": [
+      "#cda892",
+      "#b58a76"
+    ],
+    "roughness": 0.72,
+    "metallic": 0,
+    "heightMeters": 0.00002,
+    "cells": 6
+  }
+]

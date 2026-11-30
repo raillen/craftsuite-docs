@@ -1,0 +1,14 @@
+{
+  "floors": 2,
+  "width": 6,
+  "depth": 5,
+  "floorHeight": 2.5,
+  "foundationHeight": 0.2,
+  "roofHeight": 1.2,
+  "roofOverhang": 0.3,
+  "windowWidth": 1,
+  "windowHeight": 1.1,
+  "windowColumns": 2,
+  "doorWidth": 0.9,
+  "doorHeight": 2.1
+}

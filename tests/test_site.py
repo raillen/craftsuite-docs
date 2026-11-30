@@ -82,6 +82,23 @@ class SiteTests(unittest.TestCase):
                 self.assertIn((SOURCE / (section + ".md")).read_text(encoding="utf-8"), text)
             self.assertIn(b["markdown"], (DIST / "llms.txt").read_text(encoding="utf-8"))
 
+    def test_reference_assets(self):
+        data = json.loads((DIST / "assets/materials/presets.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(data), 32)
+        self.assertEqual(len({p["id"] for p in data}), 32)
+        self.assertEqual({p["family"] for p in data}, set(range(12)))
+        for p in data:
+            self.assertTrue(0 <= p["metallic"] <= 1 and 0 <= p["roughness"] <= 1)
+            self.assertTrue(2 <= p["cells"] <= 64)
+        manifest = json.loads((DIST / "assets/fixtures/manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(manifest["records"]), 5)
+        for r in manifest["records"]:
+            self.assertTrue(r["valid"])
+            self.assertEqual(r["boundary"], 0)
+            self.assertLess(r["roundTripMaxPositionError"], 1e-6)
+            self.assertTrue((DIST / "assets/fixtures" / (r["id"] + ".glb")).is_file())
+            self.assertTrue((DIST / "assets/fixtures" / (r["id"] + ".svg")).is_file())
+
     def test_llm_index(self):
         index = (DIST / "llms.txt").read_text(encoding="utf-8")
         for page in self.pages:

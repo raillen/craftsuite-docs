@@ -74,3 +74,7 @@ A revisão anterior não substitui o backlog real. Conservar API/agent control e
 ## Aprofundamento v0.4–v0.9
 
 [Especificações de famílias](spec-buildings.md). Ver também [backlog editorial](documentation-backlog.md).
+
+## Atualização de snapshot v1.0
+
+A main consultada agora é [ffbc7a3](https://github.com/raillen/polycraft/tree/ffbc7a37f2d421464de44cc5b16eb3f678d26e4b), package 0.2.0-alpha.19 e Three 0.128.0, com MCP/bridge, testes e script de performance observados. O diagnóstico anterior é histórico. [Evidências](product-evidence.md) · [Contratos](generator-contracts.md).

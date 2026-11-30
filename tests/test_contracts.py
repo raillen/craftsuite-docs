@@ -20,6 +20,22 @@ class ContractTests(unittest.TestCase):
         with self.assertRaises(ValidationError):
             validator.validate(dict(sample, generatorId="unknown"))
 
+    def test_domain_research_subsets(self):
+        for project in ("propcraft", "polycraft", "flora-gen", "charscraft"):
+            with self.subTest(project=project):
+                schema = load(project + "-research.schema.json")
+                Draft202012Validator.check_schema(schema)
+                validator = Draft202012Validator(schema)
+                sample = load(project + "-research.example.json")
+                validator.validate(sample)
+                with self.assertRaises(ValidationError):
+                    validator.validate(dict(sample, unexpected=True))
+                required = schema["required"][0]
+                invalid = dict(sample)
+                del invalid[required]
+                with self.assertRaises(ValidationError):
+                    validator.validate(invalid)
+
     def test_scene_schema(self):
         schema = load("scene-recipe.schema.json")
         Draft202012Validator.check_schema(schema)

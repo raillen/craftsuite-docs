@@ -1,0 +1,10 @@
+{
+  "family": "chair",
+  "seed": "chair-001",
+  "seatWidth": 0.46,
+  "seatDepth": 0.44,
+  "seatHeight": 0.45,
+  "legType": "four-leg",
+  "cushionThickness": 0.04,
+  "lod": 0
+}

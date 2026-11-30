@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "PolyCraft bounded research subset (not full native recipe)",
+  "properties": {
+    "floors": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "width": {
+      "type": "number",
+      "minimum": 3.2,
+      "maximum": 14
+    },
+    "depth": {
+      "type": "number",
+      "minimum": 3.2,
+      "maximum": 11
+    },
+    "floorHeight": {
+      "type": "number",
+      "minimum": 1.8,
+      "maximum": 3.4
+    },
+    "foundationHeight": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 1.2
+    },
+    "roofHeight": {
+      "type": "number",
+      "minimum": 0.3,
+      "maximum": 12
+    },
+    "roofOverhang": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1.2
+    },
+    "windowWidth": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 2.4
+    },
+    "windowHeight": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 2
+    },
+    "windowColumns": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6
+    },
+    "doorWidth": {
+      "type": "number",
+      "minimum": 0.75,
+      "maximum": 2.4
+    },
+    "doorHeight": {
+      "type": "number",
+      "minimum": 1.5,
+      "maximum": 2.75
+    }
+  },
+  "required": [
+    "floors",
+    "width",
+    "depth",
+    "floorHeight",
+    "foundationHeight",
+    "roofHeight",
+    "roofOverhang",
+    "windowWidth",
+    "windowHeight",
+    "windowColumns",
+    "doorWidth",
+    "doorHeight"
+  ]
+}

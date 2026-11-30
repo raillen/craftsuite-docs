@@ -94,3 +94,15 @@ Consulte sempre o [backlog de documentação](documentation-backlog.md) para sab
 - [Playbook de agentes](agent-workflow.md)
 
 [Manifesto de pacotes por projeto](project-bundles.json) contém os quatro Markdown integrais, além do índice LLM. As demos são referências executáveis da documentação e não renders dos produtos. Consulte o [backlog](documentation-backlog.md) para lacunas remanescentes.
+
+## v1.0 — referência executável e evidências
+
+- [Consolidação v1.0](release-1.md)
+- [Biblioteca GLSL e mapas](shader-library.md)
+- [Atlas e GLBs de referência](visual-atlas.md)
+- [Schemas por gerador](generator-contracts.md)
+- [Núcleo executável](reference-kernel.md)
+- [Evidências dos produtos](product-evidence.md)
+- [Validação GLB e round-trip](export-evidence.md)
+
+[Atlas de mapas GLSL](assets/materials/maps/index.html) · [Manifesto de fixtures GLB](assets/fixtures/manifest.json) · [Evidências de produtos](assets/product-baseline.json). Resultados gerados no CI; placeholders locais não são medições. [Backlog](documentation-backlog.md).

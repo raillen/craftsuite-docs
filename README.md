@@ -47,3 +47,9 @@ Tema claro padrão, independente do sistema operacional; botão Tema escuro com 
 [Materiais](research/material-catalog.md) · [Arte](research/art-direction.md) · [Props](research/spec-props.md) · [Arquitetura](research/spec-buildings.md) · [Flora](research/spec-flora.md) · [Personagens](research/spec-characters.md) · [GPU](research/gpu-architecture.md) · [Demos](research/demo-gallery.md) · [Validação](research/validation-suite.md) · [Integração](research/integration-contracts.md) · [Agentes](research/agent-workflow.md).
 
 O build gera também quatro pacotes Markdown de contexto (propcraft-full.md, polycraft-full.md, flora-gen-full.md, charscraft-full.md) e project-bundles.json. Testes: `node --test tests/theme.test.cjs tests/reference.test.mjs`; `node scripts/benchmark.mjs`; `glslangValidator -l research/assets/shaders/fullscreen.vert research/assets/shaders/tile.frag`. CI instala glslang-tools e grava microbenchmark CPU no site. Localmente o JSON de benchmark é placeholder até rodar o script. Nenhum resultado dos produtos é inventado.
+
+## v1.0
+
+[Consolidação](research/release-1.md) · [Shaders](research/shader-library.md) · [Atlas](research/visual-atlas.md) · [Schemas por gerador](research/generator-contracts.md) · [Núcleo](research/reference-kernel.md) · [Evidências](research/product-evidence.md) · [Export](research/export-evidence.md).
+
+O build agora requer Node 22 além de Python (gera SVG/GLB sintéticos). Testes: `node --test tests/theme.test.cjs tests/reference.test.mjs tests/mesh.test.mjs`. CI instala validadores independentes, executa Chromium e gera mapas, valida GLBs e registra baselines isoladas de commits públicos fixados. Relatórios locais sem execução ficam explicitamente not-run. Não são testes multi-engine ou renders reais dos quatro produtos.

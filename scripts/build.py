@@ -4,6 +4,7 @@ from html import escape
 import json
 import re
 import shutil
+import subprocess
 import unicodedata
 from urllib.parse import urlsplit
 from xml.sax.saxutils import escape as xml_escape
@@ -45,7 +46,7 @@ def render_markdown(source, pages):
                     child.attrSet("href", target + ".html" + ("#" + parts.fragment if parts.fragment else ""))
             if child.type == "image":
                 src = child.attrGet("src") or ""
-                if not urlsplit(src).scheme and not (SOURCE / src).is_file():
+                if not urlsplit(src).scheme and not (DIST / src).is_file():
                     raise ValueError(f"Missing image: {src}")
                 child.attrSet("loading", "lazy")
     return parser.renderer.render(tokens, parser.options, env), headings
@@ -63,6 +64,8 @@ def build():
     shutil.copytree(SOURCE / "assets", DIST / "assets")
     shutil.copyfile(CSS, DIST / "style.css")
     shutil.copyfile(ROOT / "site" / "theme.js", DIST / "theme.js")
+    subprocess.run(["node", str(ROOT / "scripts" / "generate-fixtures.mjs"), str(DIST / "assets" / "fixtures")], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+    (DIST / "assets" / "fixtures" / "validation.json").write_text(json.dumps({"status": "not-run", "note": "Run the independent validator step to generate results."}), encoding="utf-8")
     project_sections = {"propcraft": ["propcraft", "prop-lab", "spec-props"], "polycraft": ["polycraft", "poly-lab", "spec-buildings"], "flora-gen": ["flora-gen", "flora-lab", "spec-flora"], "charscraft": ["charscraft", "hair-lab", "character-lab", "spec-characters"]}
     own_sections = {s for sections in project_sections.values() for s in sections}
     common = [s for s in slugs if s not in own_sections and s != "index"]
@@ -126,7 +129,7 @@ def build():
 <div class="layout">
 <aside class="sidebar"><nav aria-label="Documentação">{''.join(nav)}</nav></aside>
 <main id="content" tabindex="-1">
-<div class="toolbar"><span>Pesquisa técnica · base versionada</span><a class="download" href="{slug}.md" download="{slug}.md">Baixar Markdown ↓</a>{bundle_link}<a href="{slug}.md">Ler fonte</a></div>
+<div class="toolbar"><span>Pesquisa técnica · v1.0</span><a class="download" href="{slug}.md" download="{slug}.md">Baixar Markdown ↓</a>{bundle_link}<a href="{slug}.md">Ler fonte</a></div>
 <nav class="toc" aria-label="Nesta página"><strong>Nesta página</strong><ul>{toc}</ul></nav>
 <article>{article}</article>
 <nav class="pager" aria-label="Páginas adjacentes">{''.join(pager)}</nav>

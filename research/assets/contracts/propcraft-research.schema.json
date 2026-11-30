@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "Proposed chair research input (not native PropCraft API)",
+  "properties": {
+    "family": {
+      "const": "chair"
+    },
+    "seed": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "\\S"
+    },
+    "seatWidth": {
+      "type": "number",
+      "minimum": 0.35,
+      "maximum": 0.65
+    },
+    "seatDepth": {
+      "type": "number",
+      "minimum": 0.3,
+      "maximum": 0.65
+    },
+    "seatHeight": {
+      "type": "number",
+      "minimum": 0.32,
+      "maximum": 0.65
+    },
+    "legType": {
+      "enum": [
+        "four-leg",
+        "sled",
+        "pedestal"
+      ]
+    },
+    "cushionThickness": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.12
+    },
+    "lod": {
+      "enum": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "required": [
+    "family",
+    "seed",
+    "seatWidth",
+    "seatDepth",
+    "seatHeight",
+    "legType",
+    "cushionThickness",
+    "lod"
+  ]
+}

@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {box,sweep,lathe,inspectMesh,fixtures,normals} from '../research/assets/mesh.mjs';
+import {encodeGLB,decodeReferenceGLB} from '../research/assets/glb.mjs';
+const near=(a,b,e=1e-6)=>assert.ok(Math.abs(a-b)<e,`${a} vs ${b}`);
+test('box volume, closed winding and bounds',()=>{const a=inspectMesh(box(2,3,4));assert.ok(a.valid);assert.equal(a.boundary,0);near(a.signedVolume,24);assert.deepEqual(a.bounds.min,[-1,0,-2]);});
+test('sweep cylinder and transported curved frames',()=>{const a=inspectMesh(sweep([[0,0,0],[0,2,0]],[1,1],64));assert.ok(a.valid);assert.equal(a.boundary,0);near(a.signedVolume,2*Math.PI,.012);const b=inspectMesh(sweep([[0,0,0],[0,1,0],[.4,1.8,.2]],[.2,.16,.08],12));assert.ok(b.valid);assert.ok(b.signedVolume>0);assert.throws(()=>sweep([[0,0,0],[0,0,0]],[1,1]));});
+test('open sweep has boundaries, closed lathe positive volume',()=>{assert.equal(inspectMesh(sweep([[0,0,0],[0,1,0]],[.2,.1],12,false)).boundary,24);const a=inspectMesh(lathe([[1,0],[1,2]],64));assert.ok(a.valid);assert.equal(a.boundary,0);near(a.signedVolume,2*Math.PI,.012);});
+test('detect malformed buffers and winding',()=>{assert.equal(inspectMesh({positions:[0,0,0,1,0,0,0,1,0],indices:[0,1,3]}).valid,false);const a=box(1,1,1);[a.indices[0],a.indices[1]]=[a.indices[1],a.indices[0]];assert.equal(inspectMesh(a).valid,false);});
+test('five fixtures round-trip static GLB and normalized normals',()=>{for(const [id,m] of Object.entries(fixtures())){const a=inspectMesh(m);assert.ok(a.valid,id+': '+a.errors);assert.equal(a.boundary,0,id);assert.ok(a.signedVolume>0,id);const n=normals(m);for(let j=0;j<n.length;j+=3)near(Math.hypot(...n.slice(j,j+3)),1);const b=decodeReferenceGLB(encodeGLB(m));assert.deepEqual(b.indices,m.indices);m.positions.forEach((v,i)=>near(v,b.positions[i]));assert.ok(inspectMesh(b).valid);}});

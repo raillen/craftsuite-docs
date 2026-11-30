@@ -1,0 +1,10 @@
+{
+  "seed": "research-bob",
+  "artStyle": "highpoly",
+  "hairStyle": "bob",
+  "hairTexture": "wavy",
+  "bangs": "curtain",
+  "pose": "neutral",
+  "animation": "none",
+  "bodyHeightFactor": 1
+}

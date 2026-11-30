@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0 — 2026-11-30
+
+- v0.9.1: shader de 12 campos, 32 presets, seis canais e laboratório WebGL2; CI captura mapas.
+- v0.9.2: cinco fixtures sintéticas com vistas SVG, GLB e manifesto gerados pelo build.
+- v0.9.3: quatro schemas de pesquisa e exemplos, mapeados às diferenças de contratos e snapshots.
+- v0.9.4: referência executável box/sweep/lathe/merge, inspeção de malhas, normais, serialização e testes GLB.
+- v0.9.5: evidência histórica PolyCraft/FloraGen e baseline isolada de commits fixos; bloqueios PropCraft/CharsCraft registrados.
+- v0.9.6: Khronos Validator e Three.js GLTFLoader para GLBs estáticos; browser e mapas calculados.
+- v1.0: consolidação, backlog, navegação, pacotes Markdown e documentação para agentes. Não modifica geradores. Resultados externos dependem de relatórios gerados no CI; não confundir fixtures sintéticas com modelos reais.
+
 ## 0.9.0 — 2026-11-30
 
 - v0.4: catálogo de 32 materiais, receitas, parâmetros e PBR por família; swatches originais.
