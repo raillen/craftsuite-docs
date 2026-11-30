@@ -8,6 +8,7 @@
 - v0.9.4: referência executável box/sweep/lathe/merge, inspeção de malhas, normais, serialização e testes GLB.
 - v0.9.5: evidência histórica PolyCraft/FloraGen e baseline isolada de commits fixos; bloqueios PropCraft/CharsCraft registrados.
 - v0.9.6: Khronos Validator e Three.js GLTFLoader para GLBs estáticos; browser e mapas calculados.
+- CI: runner de build fixado em Ubuntu 24.04 para compatibilidade com Playwright 1.51.1; primeiro run bloqueado por Ubuntu 26.04 após aprovação dos testes e GLBs.
 - v1.0: consolidação, backlog, navegação, pacotes Markdown e documentação para agentes. Não modifica geradores. Resultados externos dependem de relatórios gerados no CI; não confundir fixtures sintéticas com modelos reais.
 
 ## 0.9.0 — 2026-11-30
