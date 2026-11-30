@@ -99,6 +99,30 @@ class SiteTests(unittest.TestCase):
             self.assertTrue((DIST / "assets/fixtures" / (r["id"] + ".glb")).is_file())
             self.assertTrue((DIST / "assets/fixtures" / (r["id"] + ".svg")).is_file())
 
+    def test_project_first_navigation(self):
+        nav = json.loads((DIST / "navigation.json").read_text(encoding="utf-8"))
+        self.assertEqual([g["id"] for g in nav], ["start", "polycraft", "flora-gen", "charscraft", "propcraft", "shared", "maintenance"])
+        canonical = [p["slug"] for g in nav for c in g["categories"] for p in c["pages"]]
+        self.assertEqual(len(canonical), len(set(canonical)))
+        self.assertEqual(set(canonical), {p["id"] for p in self.pages})
+        for g in nav:
+            self.assertFalse(g["label"].startswith("v"))
+            for c in g["categories"]:
+                for p in c.get("related", []):
+                    self.assertIn(p["slug"], canonical)
+        for p in self.pages:
+            html = (DIST / p["html"]).read_text(encoding="utf-8")
+            self.assertIn(f'data-group="{p["groupId"]}" open', html)
+            self.assertIn(f'data-category="{p["categoryId"]}"', html)
+            self.assertEqual(html.count('aria-current="page"'), 1)
+            self.assertIn('aria-label="Localização"', html)
+            if p["groupId"] in {"polycraft", "flora-gen", "charscraft", "propcraft"}:
+                self.assertIn(f'download="{p["groupId"]}-full.md"', html)
+        index = (DIST / "llms.txt").read_text(encoding="utf-8")
+        self.assertIn("## PolyCraft", index)
+        self.assertIn("### Geração procedural", index)
+        self.assertNotIn("## v0.", index)
+
     def test_llm_index(self):
         index = (DIST / "llms.txt").read_text(encoding="utf-8")
         for page in self.pages:

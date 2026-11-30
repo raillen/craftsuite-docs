@@ -36,3 +36,7 @@ Materiais: material-catalog; estilos: art-direction; modelos: spec-props/spec-bu
 ## v1.0 — evidência e compatibilidade
 
 Ler release-1, generator-contracts, product-evidence, shader-library, reference-kernel e export-evidence. Node 22 é requerido para build de fixtures. Execute também tests/mesh.test.mjs. Nunca tratar schemas de pesquisa como APIs nativas; seed, versionamento, estilo, rotação e Three.js diferem. Relatórios CI distinguem fixtures sintéticas de produtos e estados not-run/blocked/failed. Preserve os commits de baseline; não executar código de outros repositórios não autorizado nem publicar logs sensíveis. Light Mode e tabela permanente preservados.
+
+## Organização por projeto (obrigatória)
+
+navigation.json usa grupos com id/label e categorias com id/label/pages; grupos de produto têm project=true. Cada slug canônico aparece exatamente uma vez em pages. Use related para links transversais dentro do projeto, sem duplicar Markdown. A ordem é Início, PolyCraft, FloraGen, CharsCraft, PropCraft, Biblioteca compartilhada, Manutenção. Novas páginas entram na categoria do projeto ou biblioteca pertinente, nunca em grupos de versão. Versões ficam no CHANGELOG.md. O build deriva sidebar, breadcrumbs, llms.txt, manifesto, navigation.json publicado e bundles da mesma hierarquia. Preserve URLs e não use JS obrigatório para navegar. Atualize o backlog editorial em cada entrega.

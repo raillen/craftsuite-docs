@@ -1,299 +1,661 @@
 [
   {
-    "group": "Introdução",
-    "pages": [
+    "id": "start",
+    "label": "Início",
+    "categories": [
       {
-        "slug": "index",
-        "label": "Visão geral"
-      },
-      {
-        "slug": "documentation-backlog",
-        "label": "O que falta documentar"
+        "id": "overview",
+        "label": "Documentação",
+        "pages": [
+          {
+            "slug": "index",
+            "label": "Visão geral"
+          },
+          {
+            "slug": "documentation-backlog",
+            "label": "O que falta documentar"
+          }
+        ]
       }
     ]
   },
   {
-    "group": "Projetos",
-    "pages": [
+    "id": "polycraft",
+    "label": "PolyCraft",
+    "project": true,
+    "categories": [
       {
-        "slug": "propcraft",
-        "label": "PropCraft · Props"
+        "id": "overview",
+        "label": "Visão geral",
+        "pages": [
+          {
+            "slug": "polycraft",
+            "label": "Diagnóstico e arquitetura"
+          }
+        ]
       },
       {
-        "slug": "polycraft",
-        "label": "PolyCraft · Arquitetura"
+        "id": "models",
+        "label": "Modelos e famílias",
+        "pages": [
+          {
+            "slug": "spec-buildings",
+            "label": "Casas, edifícios e interiores"
+          }
+        ]
       },
       {
-        "slug": "flora-gen",
-        "label": "FloraGen · Vegetação"
+        "id": "geometry",
+        "label": "Geração procedural",
+        "pages": [
+          {
+            "slug": "poly-lab",
+            "label": "Gramáticas, fachadas e coberturas"
+          }
+        ],
+        "related": [
+          {
+            "slug": "algorithms-mesh",
+            "label": "Malhas, perfis e curvas"
+          },
+          {
+            "slug": "reference-kernel",
+            "label": "Núcleo executável"
+          },
+          {
+            "slug": "algorithms-sampling",
+            "label": "Seeds e amostragem"
+          }
+        ]
       },
       {
-        "slug": "charscraft",
-        "label": "CharsCraft · Personagens"
+        "id": "materials",
+        "label": "Materiais e direção artística",
+        "pages": [],
+        "related": [
+          {
+            "slug": "materials-surfaces",
+            "label": "Madeira, pedra e construção"
+          },
+          {
+            "slug": "shader-library",
+            "label": "Biblioteca GLSL e mapas"
+          },
+          {
+            "slug": "baking-lab",
+            "label": "Baking e materiais PBR"
+          },
+          {
+            "slug": "art-direction",
+            "label": "Linguagem e estilos"
+          }
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Qualidade, exportação e integração",
+        "pages": [],
+        "related": [
+          {
+            "slug": "generator-contracts",
+            "label": "Schemas por gerador"
+          },
+          {
+            "slug": "product-evidence",
+            "label": "Evidências dos produtos"
+          },
+          {
+            "slug": "export-evidence",
+            "label": "Validação GLB e round-trip"
+          },
+          {
+            "slug": "algorithms-lod",
+            "label": "LOD e otimização"
+          },
+          {
+            "slug": "agent-api",
+            "label": "API e MCP"
+          },
+          {
+            "slug": "visual-atlas",
+            "label": "Atlas e GLBs de referência"
+          }
+        ]
       }
     ]
   },
   {
-    "group": "Laboratórios por projeto",
-    "pages": [
+    "id": "flora-gen",
+    "label": "FloraGen",
+    "project": true,
+    "categories": [
       {
-        "slug": "prop-lab",
-        "label": "Props · modelagem paramétrica"
+        "id": "overview",
+        "label": "Visão geral",
+        "pages": [
+          {
+            "slug": "flora-gen",
+            "label": "Diagnóstico e arquitetura"
+          }
+        ]
       },
       {
-        "slug": "poly-lab",
-        "label": "Arquitetura · gramáticas e telhados"
+        "id": "models",
+        "label": "Botânica e famílias",
+        "pages": [
+          {
+            "slug": "spec-flora",
+            "label": "Atlas botânico e espécies"
+          }
+        ]
       },
       {
-        "slug": "flora-lab",
-        "label": "Vegetação · crescimento e LOD"
+        "id": "geometry",
+        "label": "Crescimento e geometria",
+        "pages": [
+          {
+            "slug": "flora-lab",
+            "label": "Ramificação, folhas e LOD"
+          }
+        ],
+        "related": [
+          {
+            "slug": "algorithms-sampling",
+            "label": "Seeds e amostragem"
+          },
+          {
+            "slug": "algorithms-mesh",
+            "label": "Malhas, perfis e curvas"
+          },
+          {
+            "slug": "reference-kernel",
+            "label": "Núcleo executável"
+          }
+        ]
       },
       {
-        "slug": "hair-lab",
-        "label": "Cabelo · mechas e cards"
+        "id": "materials",
+        "label": "Materiais, vento e ambientes",
+        "pages": [],
+        "related": [
+          {
+            "slug": "materials-organic",
+            "label": "Tecidos, pele, cabelo e flora"
+          },
+          {
+            "slug": "shader-library",
+            "label": "Biblioteca GLSL e mapas"
+          },
+          {
+            "slug": "environment-advanced",
+            "label": "FFT, fluidos e ambientes"
+          },
+          {
+            "slug": "art-direction",
+            "label": "Linguagem e estilos"
+          }
+        ]
       },
       {
-        "slug": "character-lab",
-        "label": "Personagens · anatomia e roupas"
+        "id": "quality",
+        "label": "Qualidade e exportação",
+        "pages": [],
+        "related": [
+          {
+            "slug": "generator-contracts",
+            "label": "Schemas por gerador"
+          },
+          {
+            "slug": "product-evidence",
+            "label": "Evidências dos produtos"
+          },
+          {
+            "slug": "algorithms-lod",
+            "label": "LOD e otimização"
+          },
+          {
+            "slug": "export-evidence",
+            "label": "Validação GLB e round-trip"
+          },
+          {
+            "slug": "visual-atlas",
+            "label": "Atlas e GLBs de referência"
+          }
+        ]
       }
     ]
   },
   {
-    "group": "Pesquisa transversal",
-    "pages": [
+    "id": "charscraft",
+    "label": "CharsCraft",
+    "project": true,
+    "categories": [
       {
-        "slug": "geometry",
-        "label": "Geometria e algoritmos"
+        "id": "overview",
+        "label": "Visão geral",
+        "pages": [
+          {
+            "slug": "charscraft",
+            "label": "Diagnóstico e arquitetura"
+          }
+        ]
       },
       {
-        "slug": "materials",
-        "label": "GLSL e materiais"
+        "id": "models",
+        "label": "Modelos e famílias",
+        "pages": [
+          {
+            "slug": "spec-characters",
+            "label": "Corpo, cabelo e roupas"
+          }
+        ]
       },
       {
-        "slug": "water",
-        "label": "Água e ambientes"
+        "id": "hair",
+        "label": "Cabelos",
+        "pages": [
+          {
+            "slug": "hair-lab",
+            "label": "Mechas, guias e hair cards"
+          }
+        ]
       },
       {
-        "slug": "quality",
-        "label": "Qualidade e exportação"
+        "id": "character",
+        "label": "Anatomia, vestuário e rig",
+        "pages": [
+          {
+            "slug": "character-lab",
+            "label": "Anatomia, fitting e animação"
+          }
+        ]
+      },
+      {
+        "id": "materials",
+        "label": "Materiais e estilos",
+        "pages": [],
+        "related": [
+          {
+            "slug": "materials-organic",
+            "label": "Tecidos, pele, cabelo e flora"
+          },
+          {
+            "slug": "shader-library",
+            "label": "Biblioteca GLSL e mapas"
+          },
+          {
+            "slug": "art-direction",
+            "label": "Linguagem e estilos"
+          }
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Qualidade e exportação",
+        "pages": [],
+        "related": [
+          {
+            "slug": "generator-contracts",
+            "label": "Schemas por gerador"
+          },
+          {
+            "slug": "product-evidence",
+            "label": "Evidências dos produtos"
+          },
+          {
+            "slug": "export-matrix",
+            "label": "Compatibilidade de exportação"
+          },
+          {
+            "slug": "export-evidence",
+            "label": "Validação GLB e round-trip"
+          },
+          {
+            "slug": "visual-atlas",
+            "label": "Atlas e GLBs de referência"
+          }
+        ]
       }
     ]
   },
   {
-    "group": "Guias de implementação",
-    "pages": [
+    "id": "propcraft",
+    "label": "PropCraft",
+    "project": true,
+    "categories": [
       {
-        "slug": "core-lab",
-        "label": "Núcleo geométrico"
+        "id": "overview",
+        "label": "Visão geral",
+        "pages": [
+          {
+            "slug": "propcraft",
+            "label": "Diagnóstico e fundação"
+          }
+        ]
       },
       {
-        "slug": "baking-lab",
-        "label": "Baking e materiais PBR"
+        "id": "models",
+        "label": "Objetos e famílias",
+        "pages": [
+          {
+            "slug": "spec-props",
+            "label": "Mobiliário, props e componentes"
+          }
+        ]
       },
       {
-        "slug": "benchmark-lab",
-        "label": "Benchmarks e regressão"
+        "id": "geometry",
+        "label": "Modelagem paramétrica",
+        "pages": [
+          {
+            "slug": "prop-lab",
+            "label": "Perfis, encaixes e montagem"
+          }
+        ],
+        "related": [
+          {
+            "slug": "algorithms-mesh",
+            "label": "Malhas, perfis e curvas"
+          },
+          {
+            "slug": "reference-kernel",
+            "label": "Núcleo executável"
+          }
+        ]
+      },
+      {
+        "id": "materials",
+        "label": "Materiais e estilos",
+        "pages": [],
+        "related": [
+          {
+            "slug": "materials-surfaces",
+            "label": "Madeira, pedra e construção"
+          },
+          {
+            "slug": "materials-hard",
+            "label": "Metais, polímeros e vidro"
+          },
+          {
+            "slug": "materials-organic",
+            "label": "Tecidos, pele, cabelo e flora"
+          },
+          {
+            "slug": "shader-library",
+            "label": "Biblioteca GLSL e mapas"
+          },
+          {
+            "slug": "art-direction",
+            "label": "Linguagem e estilos"
+          }
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Qualidade e exportação",
+        "pages": [],
+        "related": [
+          {
+            "slug": "generator-contracts",
+            "label": "Schemas por gerador"
+          },
+          {
+            "slug": "product-evidence",
+            "label": "Evidências dos produtos"
+          },
+          {
+            "slug": "export-evidence",
+            "label": "Validação GLB e round-trip"
+          },
+          {
+            "slug": "algorithms-lod",
+            "label": "LOD e otimização"
+          },
+          {
+            "slug": "visual-atlas",
+            "label": "Atlas e GLBs de referência"
+          }
+        ]
       }
     ]
   },
   {
-    "group": "Enciclopédia de algoritmos",
-    "pages": [
+    "id": "shared",
+    "label": "Biblioteca compartilhada",
+    "categories": [
       {
-        "slug": "algorithms-mesh",
-        "label": "Malhas, perfis e curvas"
+        "id": "geometry",
+        "label": "Geometria e amostragem",
+        "pages": [
+          {
+            "slug": "geometry",
+            "label": "Geometria e algoritmos"
+          },
+          {
+            "slug": "core-lab",
+            "label": "Núcleo geométrico"
+          },
+          {
+            "slug": "algorithms-mesh",
+            "label": "Malhas, perfis e curvas"
+          },
+          {
+            "slug": "algorithms-sampling",
+            "label": "Seeds e amostragem"
+          },
+          {
+            "slug": "reference-kernel",
+            "label": "Núcleo executável"
+          }
+        ]
       },
       {
-        "slug": "algorithms-sampling",
-        "label": "Seeds e amostragem"
+        "id": "materials",
+        "label": "GLSL, texturas e materiais",
+        "pages": [
+          {
+            "slug": "materials",
+            "label": "GLSL e materiais"
+          },
+          {
+            "slug": "material-catalog",
+            "label": "Catálogo de materiais"
+          },
+          {
+            "slug": "materials-surfaces",
+            "label": "Madeira, pedra e construção"
+          },
+          {
+            "slug": "materials-hard",
+            "label": "Metais, polímeros e vidro"
+          },
+          {
+            "slug": "materials-organic",
+            "label": "Tecidos, pele, cabelo e flora"
+          },
+          {
+            "slug": "materials-recipes",
+            "label": "Receitas e portabilidade"
+          },
+          {
+            "slug": "algorithms-glsl",
+            "label": "Funções GLSL e texturas"
+          },
+          {
+            "slug": "shader-library",
+            "label": "Biblioteca GLSL e mapas"
+          },
+          {
+            "slug": "baking-lab",
+            "label": "Baking e materiais PBR"
+          }
+        ]
       },
       {
-        "slug": "algorithms-glsl",
-        "label": "Funções GLSL e texturas"
+        "id": "environment",
+        "label": "Água e ambientes",
+        "pages": [
+          {
+            "slug": "water",
+            "label": "Água e ambientes"
+          },
+          {
+            "slug": "algorithms-water",
+            "label": "Água e ondas Gerstner"
+          },
+          {
+            "slug": "environment-advanced",
+            "label": "FFT, fluidos e ambientes"
+          }
+        ]
       },
       {
-        "slug": "algorithms-water",
-        "label": "Água e ondas Gerstner"
+        "id": "art",
+        "label": "Direção artística",
+        "pages": [
+          {
+            "slug": "art-direction",
+            "label": "Linguagem e estilos"
+          },
+          {
+            "slug": "art-palette",
+            "label": "Paletas e iluminação"
+          },
+          {
+            "slug": "art-composition",
+            "label": "Atlas e composição"
+          }
+        ]
       },
       {
-        "slug": "algorithms-lod",
-        "label": "LOD e otimização"
+        "id": "gpu",
+        "label": "GPU, WASM e performance",
+        "pages": [
+          {
+            "slug": "gpu-architecture",
+            "label": "Arquitetura de backends"
+          },
+          {
+            "slug": "gpu-webgl",
+            "label": "WebGL2 e shaders"
+          },
+          {
+            "slug": "gpu-webgpu",
+            "label": "WebGPU e compute"
+          },
+          {
+            "slug": "gpu-workers",
+            "label": "WASM, workers e memória"
+          },
+          {
+            "slug": "algorithms-lod",
+            "label": "LOD e otimização"
+          }
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Qualidade, testes e exportação",
+        "pages": [
+          {
+            "slug": "quality",
+            "label": "Qualidade e exportação"
+          },
+          {
+            "slug": "benchmark-lab",
+            "label": "Benchmarks e regressão"
+          },
+          {
+            "slug": "validation-suite",
+            "label": "Testes e benchmarks"
+          },
+          {
+            "slug": "export-matrix",
+            "label": "Compatibilidade de exportação"
+          },
+          {
+            "slug": "export-evidence",
+            "label": "Validação GLB e round-trip"
+          },
+          {
+            "slug": "product-evidence",
+            "label": "Evidências dos produtos"
+          }
+        ]
+      },
+      {
+        "id": "demos",
+        "label": "Atlas e demonstrações",
+        "pages": [
+          {
+            "slug": "demo-gallery",
+            "label": "Laboratório interativo"
+          },
+          {
+            "slug": "visual-atlas",
+            "label": "Atlas e GLBs de referência"
+          }
+        ]
+      },
+      {
+        "id": "integration",
+        "label": "Integração e agentes",
+        "pages": [
+          {
+            "slug": "integration-contracts",
+            "label": "Contratos compartilhados"
+          },
+          {
+            "slug": "integration-scenes",
+            "label": "Composição de cenas"
+          },
+          {
+            "slug": "generator-contracts",
+            "label": "Schemas por gerador"
+          },
+          {
+            "slug": "agent-api",
+            "label": "API e MCP"
+          },
+          {
+            "slug": "agent-workflow",
+            "label": "Playbook de agentes"
+          }
+        ]
+      },
+      {
+        "id": "sources",
+        "label": "Fontes e licenças",
+        "pages": [
+          {
+            "slug": "references",
+            "label": "Fontes e estudos"
+          },
+          {
+            "slug": "dependencies",
+            "label": "Dependências e licenças"
+          }
+        ]
       }
     ]
   },
   {
-    "group": "v0.4 · Enciclopédia de materiais",
-    "pages": [
+    "id": "maintenance",
+    "label": "Manutenção",
+    "categories": [
       {
-        "slug": "material-catalog",
-        "label": "Catálogo de materiais"
-      },
-      {
-        "slug": "materials-surfaces",
-        "label": "Madeira, pedra e construção"
-      },
-      {
-        "slug": "materials-hard",
-        "label": "Metais, polímeros e vidro"
-      },
-      {
-        "slug": "materials-organic",
-        "label": "Tecidos, pele, cabelo e flora"
-      },
-      {
-        "slug": "materials-recipes",
-        "label": "Receitas e portabilidade"
-      }
-    ]
-  },
-  {
-    "group": "v0.5 · Direção artística",
-    "pages": [
-      {
-        "slug": "art-direction",
-        "label": "Linguagem e estilos"
-      },
-      {
-        "slug": "art-palette",
-        "label": "Paletas e iluminação"
-      },
-      {
-        "slug": "art-composition",
-        "label": "Atlas e composição"
-      }
-    ]
-  },
-  {
-    "group": "v0.6 · Especificações de modelos",
-    "pages": [
-      {
-        "slug": "spec-props",
-        "label": "PropCraft · famílias"
-      },
-      {
-        "slug": "spec-buildings",
-        "label": "PolyCraft · famílias"
-      },
-      {
-        "slug": "spec-flora",
-        "label": "FloraGen · atlas botânico"
-      },
-      {
-        "slug": "spec-characters",
-        "label": "CharsCraft · corpo, cabelo e roupas"
-      }
-    ]
-  },
-  {
-    "group": "v0.7 · Infraestrutura e exportação",
-    "pages": [
-      {
-        "slug": "gpu-architecture",
-        "label": "Arquitetura de backends"
-      },
-      {
-        "slug": "gpu-webgl",
-        "label": "WebGL2 e shaders"
-      },
-      {
-        "slug": "gpu-webgpu",
-        "label": "WebGPU e compute"
-      },
-      {
-        "slug": "gpu-workers",
-        "label": "WASM, workers e memória"
-      },
-      {
-        "slug": "environment-advanced",
-        "label": "FFT, fluidos e ambientes"
-      },
-      {
-        "slug": "export-matrix",
-        "label": "Compatibilidade de exportação"
-      }
-    ]
-  },
-  {
-    "group": "v0.8 · Demos e validação",
-    "pages": [
-      {
-        "slug": "demo-gallery",
-        "label": "Laboratório interativo"
-      },
-      {
-        "slug": "validation-suite",
-        "label": "Testes e benchmarks"
-      }
-    ]
-  },
-  {
-    "group": "v0.9 · Integração e agentes",
-    "pages": [
-      {
-        "slug": "integration-contracts",
-        "label": "Contratos compartilhados"
-      },
-      {
-        "slug": "integration-scenes",
-        "label": "Composição de cenas"
-      },
-      {
-        "slug": "agent-api",
-        "label": "API e MCP"
-      },
-      {
-        "slug": "agent-workflow",
-        "label": "Playbook de agentes"
-      }
-    ]
-  },
-  {
-    "group": "v1.0 · Referências executáveis e evidências",
-    "pages": [
-      {
-        "slug": "release-1",
-        "label": "Consolidação v1.0"
-      },
-      {
-        "slug": "shader-library",
-        "label": "Biblioteca GLSL e mapas"
-      },
-      {
-        "slug": "visual-atlas",
-        "label": "Atlas e GLBs de referência"
-      },
-      {
-        "slug": "generator-contracts",
-        "label": "Schemas por gerador"
-      },
-      {
-        "slug": "reference-kernel",
-        "label": "Núcleo executável"
-      },
-      {
-        "slug": "product-evidence",
-        "label": "Evidências dos produtos"
-      },
-      {
-        "slug": "export-evidence",
-        "label": "Validação GLB e round-trip"
-      }
-    ]
-  },
-  {
-    "group": "Evolução",
-    "pages": [
-      {
-        "slug": "roadmap",
-        "label": "Craft Core e roadmap"
-      },
-      {
-        "slug": "references",
-        "label": "Fontes e estudos"
-      },
-      {
-        "slug": "dependencies",
-        "label": "Dependências e licenças"
+        "id": "planning",
+        "label": "Planejamento e histórico",
+        "pages": [
+          {
+            "slug": "roadmap",
+            "label": "Roadmap técnico"
+          },
+          {
+            "slug": "release-1",
+            "label": "Histórico e consolidação"
+          }
+        ]
       }
     ]
   }

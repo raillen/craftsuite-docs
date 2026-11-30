@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 — 2026-11-30
+
+- Reorganização por projeto e categoria; versões removidas dos grupos de navegação e da página inicial.
+- Biblioteca compartilhada canônica com atalhos contextuais nos projetos; sidebar expansível nativa, breadcrumbs e download integral em todas as páginas de projeto.
+- Índices LLM, manifesto e bundles derivados da hierarquia; URLs preservadas; regra permanente em AGENTS.md e testes de navegação.
+- Nenhuma alteração nas pesquisas técnicas ou nos quatro geradores.
+
 ## 1.0.0 — 2026-11-30
 
 - v0.9.1: shader de 12 campos, 32 presets, seis canais e laboratório WebGL2; CI captura mapas.

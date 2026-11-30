@@ -38,3 +38,7 @@ Atualizado em 30/11/2026. v1.0 consolida a primeira base técnica; não encerra 
 | v1.0 | [Consolidação](release-1.md) | índice, contexto Markdown, testes, backlog |
 
 Próxima prioridade: P0 implementação e evidência específica por produto, sem alterar projetos irmãos por tarefa documental. Não marcar cobertura completa só por quantidade de páginas. PropCraft sem app e CharsCraft sem lock/CI observado são bloqueadores de baseline reproduzível.
+
+## Organização editorial v1.0.1
+
+Sidebar e índice LLM reorganizados por projeto e categoria, com biblioteca transversal canônica. Os 20 IDs e entregáveis técnicos permanecem abertos; esta revisão é de arquitetura da informação, não de implementação dos algoritmos.

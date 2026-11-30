@@ -53,3 +53,7 @@ O build gera também quatro pacotes Markdown de contexto (propcraft-full.md, pol
 [Consolidação](research/release-1.md) · [Shaders](research/shader-library.md) · [Atlas](research/visual-atlas.md) · [Schemas por gerador](research/generator-contracts.md) · [Núcleo](research/reference-kernel.md) · [Evidências](research/product-evidence.md) · [Export](research/export-evidence.md).
 
 O build agora requer Node 22 além de Python (gera SVG/GLB sintéticos). Testes: `node --test tests/theme.test.cjs tests/reference.test.mjs tests/mesh.test.mjs`. CI instala validadores independentes, executa Chromium e gera mapas, valida GLBs e registra baselines isoladas de commits públicos fixados. Relatórios locais sem execução ficam explicitamente not-run. Não são testes multi-engine ou renders reais dos quatro produtos.
+
+## Navegação por projeto e assunto
+
+O site agrupa a pesquisa em PolyCraft, FloraGen, CharsCraft, PropCraft, Biblioteca compartilhada e Manutenção. `navigation.json` define grupos, categorias e páginas canônicas; `related` fornece atalhos para pesquisa compartilhada. A sidebar usa disclosure nativo, com seção atual expandida sem JavaScript. O índice LLM, breadcrumbs, manifesto e pacotes derivam dessa mesma estrutura. Versões permanecem apenas no histórico editorial. URLs HTML e Markdown existentes foram preservadas.
