@@ -71,3 +71,7 @@ Preferir operações diretas para formas simples; CSG em peças realmente sólid
 [Laboratório do núcleo geométrico](core-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
 
 **Atualização Clipper2:** o repositório original foi arquivado; usar [PolyClipping/Clipper2](https://github.com/PolyClipping/Clipper2) como referência de manutenção, verificar wrapper web. Ver [registro de dependências](dependencies.md).
+
+## Enciclopédia v0.3
+
+[Malhas, perfis e curvas](algorithms-mesh.md) · [Seeds e distribuição](algorithms-sampling.md).

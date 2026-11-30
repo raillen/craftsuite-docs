@@ -48,3 +48,9 @@ Análise anterior baseada em README, árvore de arquivos e inspeção seletiva d
 Todos os laboratórios são propostas de experimentos; não relatam implementações já aprovadas.
 
 - [Registro de dependências e licenças](dependencies.md): verificação pontual das principais bibliotecas.
+
+## Enciclopédia v0.3 e próximos passos
+
+[Malhas e curvas](algorithms-mesh.md) · [Seeds e amostragem](algorithms-sampling.md) · [GLSL](algorithms-glsl.md) · [Água Gerstner](algorithms-water.md) · [LOD e otimização](algorithms-lod.md).
+
+Consulte sempre o [backlog de documentação](documentation-backlog.md) para saber quais assuntos ainda precisam ser adicionados. Exemplos originais são didáticos, não testes executados nos produtos.

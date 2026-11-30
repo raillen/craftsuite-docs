@@ -24,3 +24,7 @@ Título; data/revisão; projeto; status; evidência; objetivo; algoritmo; fontes
 ## Roteamento de pesquisas v0.2
 
 Leia o laboratório relevante (prop-lab, poly-lab, flora-lab, hair-lab, character-lab) após o diagnóstico. Consulte core-lab e baking-lab para operações compartilhadas, benchmark-lab para registro de evidências. Pseudocódigo é original e ilustrativo, não uma API implementada. Antes de adaptar, confirme os arquivos e contratos no projeto atual.
+
+## Backlog editorial e apresentação
+
+Atualize research/documentation-backlog.md e CHANGELOG.md a cada revisão. A resposta de entrega deve incluir tabela do que ainda precisa ser documentado, com prioridade, estado e entregável faltante. Não confundir cobertura documental com implementação dos produtos. Tema claro deve permanecer padrão, independente de prefers-color-scheme; tema escuro somente por escolha explícita. O conteúdo e links devem funcionar sem JS; o script do tema é opcional. Rode também `node --test tests/theme.test.cjs` ao alterar o tema.

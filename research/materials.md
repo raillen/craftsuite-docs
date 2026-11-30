@@ -80,3 +80,7 @@ Rasterizar geometria no espaço UV, interpolar posição/normal/tangente e avali
 ## Aprofundamento v0.2
 
 [Laboratório PBR e baking UV](baking-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
+
+## Enciclopédia v0.3
+
+[Funções GLSL e texturas](algorithms-glsl.md).

@@ -55,6 +55,23 @@ class SiteTests(unittest.TestCase):
                     other.feed(resolved.read_text(encoding="utf-8"))
                     self.assertIn(url.fragment, other.ids, f"{path}: {target}")
 
+    def test_light_default_and_backlog(self):
+        css = (DIST / "style.css").read_text(encoding="utf-8")
+        self.assertIn("color-scheme:light", css)
+        self.assertIn(':root[data-theme="dark"]', css)
+        self.assertNotIn("prefers-color-scheme", css)
+        self.assertTrue((DIST / "theme.js").is_file())
+        for page in self.pages:
+            html = (DIST / page["html"]).read_text(encoding="utf-8")
+            self.assertIn('data-theme="light"', html)
+            self.assertIn('src="theme.js"', html)
+            self.assertIn('id="theme-toggle"', html)
+            self.assertIn('aria-pressed="false" hidden', html)
+            self.assertIn('href="documentation-backlog.html"', html)
+        backlog = (DIST / "documentation-backlog.md").read_text(encoding="utf-8")
+        for i in range(1, 21):
+            self.assertIn(f"DOC-{i:02}", backlog)
+
     def test_llm_index(self):
         index = (DIST / "llms.txt").read_text(encoding="utf-8")
         for page in self.pages:

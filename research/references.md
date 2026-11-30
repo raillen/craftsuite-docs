@@ -76,3 +76,12 @@ Público não significa open source. Registrar SPDX, URL do LICENSE, commit, dep
 Verificação de licença e teste de integração continuam pendentes por dependência.
 
 [Registro de dependências e licenças](dependencies.md) — metadados verificados em 30/11/2026.
+
+## Fontes complementares v0.3
+
+- [Bridson, Fast Poisson Disk Sampling in Arbitrary Dimensions (2007)](https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf): amostragem por grade e lista ativa; [guia](algorithms-sampling.md).
+- [Gustavson e McEwan, Tiling Simplex Noise and Flow Noise (JCGT 2022)](https://jcgt.org/published/0011/01/02/): ruído periódico e derivadas; [guia](algorithms-glsl.md).
+- [GPU Gems, Effective Water Simulation from Physical Models](https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-1-effective-water-simulation-physical-models): ondas e derivadas; [guia](algorithms-water.md).
+- [Meshoptimizer JS](https://github.com/zeux/meshoptimizer/blob/master/js/README.md): simplifyWithAttributes; [guia](algorithms-lod.md).
+- [Three.js BufferGeometry](https://threejs.org/docs/pages/BufferGeometry.html): buffers e tangentes MikkTSpace.
+- [KHR_materials_anisotropy](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_anisotropy/README.md): material direcional e requisitos de tangente; conferir suporte do exportador e renderer.

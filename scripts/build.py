@@ -62,6 +62,7 @@ def build():
     DIST.mkdir()
     shutil.copytree(SOURCE / "assets", DIST / "assets")
     shutil.copyfile(CSS, DIST / "style.css")
+    shutil.copyfile(ROOT / "site" / "theme.js", DIST / "theme.js")
     index = ["# CraftSuite Docs", "", "> Pesquisa procedural 3D em português. Markdown canônico; propostas não são implementações.", ""]
     for group in groups:
         index += ["## " + group["group"], ""]
@@ -93,10 +94,11 @@ def build():
             pager.append(f'<a href="{slugs[pos+1]}.html" rel="next">{escape(pages[pos+1]["label"])} →</a>')
         title = source.splitlines()[0].removeprefix("# ")
         html = f"""<!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} | CraftSuite Docs</title>
 <meta name="description" content="{escape(label)} — pesquisa técnica de geração procedural 3D">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="{BASE}{slug}.html">
 <link rel="alternate" type="text/markdown" href="{slug}.md">
@@ -104,11 +106,11 @@ def build():
 </head><body>
 <a class="skip" href="#content">Pular para o conteúdo</a>
 <header class="top"><a href="index.html" class="brand">CraftSuite <span>Docs</span></a>
-<nav aria-label="Recursos"><a href="llms.txt">LLMs</a><a href="llms-full.txt">Contexto integral</a><a href="https://github.com/raillen/craftsuite-docs">GitHub</a></nav></header>
+<nav aria-label="Recursos"><a href="llms.txt">LLMs</a><a href="llms-full.txt">Contexto integral</a><a href="https://github.com/raillen/craftsuite-docs">GitHub</a><button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" hidden>Tema escuro</button></nav></header>
 <div class="layout">
 <aside class="sidebar"><nav aria-label="Documentação">{''.join(nav)}</nav></aside>
 <main id="content" tabindex="-1">
-<div class="toolbar"><span>Pesquisa técnica · revisão inicial</span><a class="download" href="{slug}.md" download="{slug}.md">Baixar Markdown ↓</a><a href="{slug}.md">Ler fonte</a></div>
+<div class="toolbar"><span>Pesquisa técnica · base versionada</span><a class="download" href="{slug}.md" download="{slug}.md">Baixar Markdown ↓</a><a href="{slug}.md">Ler fonte</a></div>
 <nav class="toc" aria-label="Nesta página"><strong>Nesta página</strong><ul>{toc}</ul></nav>
 <article>{article}</article>
 <nav class="pager" aria-label="Páginas adjacentes">{''.join(pager)}</nav>

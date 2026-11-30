@@ -56,3 +56,7 @@ Ordem qualitativa da pesquisa anterior (sem benchmark): Infinigen, Manifold, Mat
 3. Galerias antes/depois com autorização de publicação e metadados.
 4. Indexação de referências por tecnologia, licença e nível de adoção.
 5. Revisão periódica dos snapshots e registro de decisões.
+
+## Backlog editorial
+
+O [backlog de documentação](documentation-backlog.md) acompanha lacunas de pesquisa separadamente das tarefas de implementação CORE, PROP, POLY, FLORA e CHAR. Atualizar a cada entrega.

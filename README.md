@@ -35,3 +35,9 @@ Edite research/*.md, acrescente figuras locais em research/assets/ e registre no
 - [Craft Core: contratos e geometria](research/core-lab.md)
 - [Craft Materials: baking PBR](research/baking-lab.md)
 - [Protocolo de benchmarks](research/benchmark-lab.md)
+
+## Enciclopédia e tema (v0.3)
+
+Tema claro padrão, independente do sistema operacional; botão Tema escuro com preferência local persistente. O script é opcional: sem JavaScript, o HTML permanece claro e legível. Testes de tema: `node --test tests/theme.test.cjs` (Node 22).
+
+[Backlog permanente de documentação](research/documentation-backlog.md) · [Malhas](research/algorithms-mesh.md) · [Amostragem](research/algorithms-sampling.md) · [GLSL](research/algorithms-glsl.md) · [Água](research/algorithms-water.md) · [LOD](research/algorithms-lod.md).

@@ -58,3 +58,7 @@ Ferramentas: [Playwright](https://github.com/microsoft/playwright), [fast-check]
 ## Aprofundamento v0.2
 
 [Protocolo de benchmarks e regressão](benchmark-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
+
+## Enciclopédia v0.3
+
+[LOD e otimização](algorithms-lod.md).

@@ -41,3 +41,7 @@ Para água estilizada começar por malha subdividida + poucas ondas Gerstner, no
 | [Bonsai](https://github.com/scallyw4g/bonsai) | Engine voxel e terreno GPU |
 
 Aplicações: jardins do PolyCraft, plantas aquáticas do FloraGen, fontes e recipientes do PropCraft, VFX do CharsCraft. Altura do terreno e máscaras de bioma podem orientar distribuição de vegetação, água, umidade e materiais. Priorizar compatibilidade com contratos de cena, não ampliar escopo antes de estabilizar cada projeto.
+
+## Enciclopédia v0.3
+
+[Água procedural e Gerstner](algorithms-water.md).

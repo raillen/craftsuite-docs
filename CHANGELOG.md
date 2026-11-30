@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — 2026-11-30
+
+- Enciclopédia inicial com cinco capítulos: malhas/perfis/sweeps, seeds/amostragem, GLSL/texturas, Gerstner e LOD/otimização. Exemplos TypeScript/GLSL originais, não compilados nos produtos.
+- Backlog editorial permanente com 20 frentes, prioridade, estado e entregável faltante; regra de manutenção em AGENTS.md.
+- Tema claro padrão independente do sistema; botão tema escuro, preferência local, fallback sem JS e testes Python/Node.
+- Fontes primárias e links cruzados; nenhuma alteração nos quatro produtos.
+
 ## 0.2.0 — 2026-11-30
 
 - Oito capítulos de laboratório: props, arquitetura, vegetação, cabelo, anatomia/vestuário, núcleo, baking e benchmarks.

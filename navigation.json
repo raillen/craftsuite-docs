@@ -5,6 +5,10 @@
       {
         "slug": "index",
         "label": "Visão geral"
+      },
+      {
+        "slug": "documentation-backlog",
+        "label": "O que falta documentar"
       }
     ]
   },
@@ -89,6 +93,31 @@
       {
         "slug": "benchmark-lab",
         "label": "Benchmarks e regressão"
+      }
+    ]
+  },
+  {
+    "group": "Enciclopédia de algoritmos",
+    "pages": [
+      {
+        "slug": "algorithms-mesh",
+        "label": "Malhas, perfis e curvas"
+      },
+      {
+        "slug": "algorithms-sampling",
+        "label": "Seeds e amostragem"
+      },
+      {
+        "slug": "algorithms-glsl",
+        "label": "Funções GLSL e texturas"
+      },
+      {
+        "slug": "algorithms-water",
+        "label": "Água e ondas Gerstner"
+      },
+      {
+        "slug": "algorithms-lod",
+        "label": "LOD e otimização"
       }
     ]
   },
