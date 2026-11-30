@@ -61,3 +61,7 @@ Usar [materiais compartilhados](materials.md), com direção de fibras por peça
 | PROP-05 | Componentes reutilizáveis | Mínimo duas famílias por primitiva extraída |
 
 Registrar seeds extremas e típicas; verificar movimentos de portas, apoio e conectores; exportar e reimportar GLB. Ver [qualidade](quality.md) e [roadmap](roadmap.md).
+
+## Aprofundamento v0.2
+
+[Laboratório de modelagem paramétrica](prop-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.

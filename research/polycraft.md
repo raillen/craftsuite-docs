@@ -64,3 +64,9 @@ LOD0: detalhes de silhueta e parte de telhas/pedras reais. LOD1: menos peças. L
 | POLY-06 | P2 interiores | Circulação e conectores com dimensões em metros |
 
 A revisão anterior não substitui o backlog real. Conservar API/agent control e migração incremental por famílias conforme documentação do repositório.
+
+## Aprofundamento v0.2
+
+[Laboratório de gramáticas e coberturas](poly-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
+
+**Atualização Clipper2:** o repositório original foi arquivado; usar [PolyClipping/Clipper2](https://github.com/PolyClipping/Clipper2) como referência de manutenção, verificar wrapper web. Ver [registro de dependências](dependencies.md).

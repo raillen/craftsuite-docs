@@ -33,3 +33,18 @@ Os documentos são recomendações de pesquisa, não declarações de que as fun
 ## Limites
 
 Análise anterior baseada em README, árvore de arquivos e inspeção seletiva de código. Não houve compilação, auditoria completa de licenças ou avaliação visual em execução. Diagramas são originais e esquemáticos; não são resultados renderizados. Referências externas são pontos de partida, não dependências aprovadas.
+
+## Laboratórios técnicos v0.2
+
+- [PropCraft: modelagem paramétrica](prop-lab.md)
+- [PolyCraft: gramáticas e coberturas](poly-lab.md)
+- [FloraGen: crescimento e impostores](flora-lab.md)
+- [CharsCraft: cabelos híbridos](hair-lab.md)
+- [CharsCraft: anatomia, vestuário e rig](character-lab.md)
+- [Craft Core: contratos e geometria](core-lab.md)
+- [Craft Materials: baking PBR](baking-lab.md)
+- [Protocolo de benchmarks](benchmark-lab.md)
+
+Todos os laboratórios são propostas de experimentos; não relatam implementações já aprovadas.
+
+- [Registro de dependências e licenças](dependencies.md): verificação pontual das principais bibliotecas.

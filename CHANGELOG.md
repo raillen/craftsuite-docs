@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 — 2026-11-30
+
+- Oito capítulos de laboratório: props, arquitetura, vegetação, cabelo, anatomia/vestuário, núcleo, baking e benchmarks.
+- Algoritmos, pseudocódigo original, contratos, casos degenerados, critérios de aceite e matrizes de experimentos por domínio.
+- Novas referências: Hair Meshes, Real-time Hair Mesh Simulation, Real-time Physically Guided Hair Interpolation, GarmentCode oficial, documentação CGAL, PSRDNoise, glTF 2.0 e impostores octaédricos.
+- Registro pontual de 19 repositórios e licenças; atualização da migração Clipper2.
+- Navegação agrupada, links cruzados e guia de leitura para agentes. Nenhum algoritmo de produto foi implementado ou medido nesta revisão.
+
 ## 0.1.0 — 2026-11-30
 
 - Consolidação inicial das duas pesquisas: quatro projetos, geometria, GLSL/materiais, água/ambientes, qualidade e exportação, arquitetura e roadmap, fontes.

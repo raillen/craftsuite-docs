@@ -65,3 +65,9 @@ Garland & Heckbert (1997), Surface Simplification Using Quadric Error Metrics ([
 ## Decisões
 
 Preferir operações diretas para formas simples; CSG em peças realmente sólidas. Superfícies intencionalmente abertas (folhas, hair cards, tecidos) não devem ser rejeitadas por teste de watertight. Validar por contrato semântico. Medir a qualidade com os mesmos casos de entrada e preservar versões legadas.
+
+## Aprofundamento v0.2
+
+[Laboratório do núcleo geométrico](core-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
+
+**Atualização Clipper2:** o repositório original foi arquivado; usar [PolyClipping/Clipper2](https://github.com/PolyClipping/Clipper2) como referência de manutenção, verificar wrapper web. Ver [registro de dependências](dependencies.md).

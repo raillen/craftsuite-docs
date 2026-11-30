@@ -77,3 +77,7 @@ Dobras: pipe (gravidade), zigzag (cotovelo/joelho), spiral (torção), diaper (e
 | CHAR-06 | P1 LOD e rig | Pesos normalizados, 30 ossos dos dedos, clips e exportação preservados |
 
 [Materiais](materials.md) · [Qualidade](quality.md) · [Geometria](geometry.md).
+
+## Aprofundamento v0.2
+
+[Laboratório de cabelos](hair-lab.md) · [Anatomia, vestuário e rig](character-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.

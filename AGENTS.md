@@ -20,3 +20,7 @@ Base pública de pesquisa técnica para apoiar agentes e desenvolvedores. Leia r
 ## Modelo de nova pesquisa
 
 Título; data/revisão; projeto; status; evidência; objetivo; algoritmo; fontes; aplicação no código; alternativas; licença/riscos; experimento; critérios; resultados ou pendências. Use português e termos técnicos originais quando úteis.
+
+## Roteamento de pesquisas v0.2
+
+Leia o laboratório relevante (prop-lab, poly-lab, flora-lab, hair-lab, character-lab) após o diagnóstico. Consulte core-lab e baking-lab para operações compartilhadas, benchmark-lab para registro de evidências. Pseudocódigo é original e ilustrativo, não uma API implementada. Antes de adaptar, confirme os arquivos e contratos no projeto atual.

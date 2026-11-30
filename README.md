@@ -24,3 +24,14 @@ Em Settings → Pages → Build and deployment → Source, selecione GitHub Acti
 ## Manutenção
 
 Edite research/*.md, acrescente figuras locais em research/assets/ e registre no CHANGELOG.md. Para nova página, adicione a entrada em navigation.json. O Markdown é a fonte de verdade; não editar dist manualmente. Consulte AGENTS.md. Documentos são pesquisa e propostas, não garantias de implementação ou desempenho. Links de projetos privados exigem acesso. Não publicar código privado, screenshots sem autorização ou material de terceiros sem licença.
+
+## Laboratórios de implementação (v0.2)
+
+- [PropCraft: modelagem paramétrica](research/prop-lab.md)
+- [PolyCraft: gramáticas e coberturas](research/poly-lab.md)
+- [FloraGen: crescimento e impostores](research/flora-lab.md)
+- [CharsCraft: cabelos híbridos](research/hair-lab.md)
+- [CharsCraft: anatomia, vestuário e rig](research/character-lab.md)
+- [Craft Core: contratos e geometria](research/core-lab.md)
+- [Craft Materials: baking PBR](research/baking-lab.md)
+- [Protocolo de benchmarks](research/benchmark-lab.md)

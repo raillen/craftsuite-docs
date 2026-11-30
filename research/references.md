@@ -57,3 +57,22 @@ Revisão 30/11/2026. As tabelas das páginas especializadas são o catálogo pri
 ## Licenciamento e evidências
 
 Público não significa open source. Registrar SPDX, URL do LICENSE, commit, dependências, assets e modelos antes de incorporar código. MIT/BSD/Apache são geralmente permissivas, GPL exige avaliação de distribuição, licenças duais/comerciais e não comerciais requerem cuidado. CGAL, LYGIA, ShaderBrew e Hair Simulator merecem revisão específica. Sem licença explícita: estudar conceitos, não copiar código. Separar observação, hipótese, proposta e resultado validado. Não inventar medições, datas ou permissões.
+
+## Referências complementares v0.2
+
+| Fonte primária | Técnica | Guia |
+|---|---|---|
+| [Hair Meshes (2009)](https://doi.org/10.1145/1618452.1618512) | Volume e trajetória de fios | [Cabelos](hair-lab.md) |
+| [Real-time Hair Mesh Simulation (2016)](https://doi.org/10.1145/2856400.2856412) | Dinâmica de volume capilar | [Cabelos](hair-lab.md) |
+| [Real-time Physically Guided Hair Interpolation (2024)](https://doi.org/10.1145/3658176) | Interpolação guiada por forças | [Cabelos](hair-lab.md) |
+| [GarmentCode oficial](https://github.com/maria-korosteleva/GarmentCode) | Moldes paramétricos | [Vestuário](character-lab.md) |
+| [CGAL Straight Skeleton](https://doc.cgal.org/latest/Straight_skeleton_2/index.html) | Coberturas e offsets | [Arquitetura](poly-lab.md) |
+| [Space Colonization C](https://github.com/jakobrichert/space-colonization) | Implementação de crescimento | [Vegetação](flora-lab.md) |
+| [Octahedral impostor TSL](https://github.com/ektogamat/octahedral-impostor-component) | Atlas multidirecional | [Vegetação](flora-lab.md) |
+| [three-octahedral-impostor](https://github.com/Ctrlmonster/three-octahedral-impostor) | Referência experimental Three.js | [Vegetação](flora-lab.md) |
+| [glTF 2.0](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) | Contrato de exportação | [Baking](baking-lab.md) |
+| [glTF Transform simplify](https://gltf-transform.dev/modules/functions/functions/simplify) | Simplificação | [Benchmarks](benchmark-lab.md) |
+
+Verificação de licença e teste de integração continuam pendentes por dependência.
+
+[Registro de dependências e licenças](dependencies.md) — metadados verificados em 30/11/2026.

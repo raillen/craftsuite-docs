@@ -54,3 +54,7 @@ Triângulos por asset; não são medições nem limites universais. Hair budget 
 | Exportação | Validação, round-trip, dimensões, clips, cor |
 
 Ferramentas: [Playwright](https://github.com/microsoft/playwright), [fast-check](https://github.com/dubzzz/fast-check), [pixelmatch](https://github.com/mapbox/pixelmatch). Usar mesma resolução, seed, câmera, exposição e luz. Capturar frente, lateral, costas, topo, 3/4, wireframe, clay, PBR; poses para personagens e estações para vegetação. Testar seeds extremas e aleatórias em lotes; registrar revisão, hardware e navegador. Comparar renders e realizar avaliação artística humana. Diferenciar baseline de aprovação artística.
+
+## Aprofundamento v0.2
+
+[Protocolo de benchmarks e regressão](benchmark-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.

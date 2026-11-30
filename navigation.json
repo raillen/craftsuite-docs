@@ -30,6 +30,31 @@
     ]
   },
   {
+    "group": "Laboratórios por projeto",
+    "pages": [
+      {
+        "slug": "prop-lab",
+        "label": "Props · modelagem paramétrica"
+      },
+      {
+        "slug": "poly-lab",
+        "label": "Arquitetura · gramáticas e telhados"
+      },
+      {
+        "slug": "flora-lab",
+        "label": "Vegetação · crescimento e LOD"
+      },
+      {
+        "slug": "hair-lab",
+        "label": "Cabelo · mechas e cards"
+      },
+      {
+        "slug": "character-lab",
+        "label": "Personagens · anatomia e roupas"
+      }
+    ]
+  },
+  {
     "group": "Pesquisa transversal",
     "pages": [
       {
@@ -51,6 +76,23 @@
     ]
   },
   {
+    "group": "Guias de implementação",
+    "pages": [
+      {
+        "slug": "core-lab",
+        "label": "Núcleo geométrico"
+      },
+      {
+        "slug": "baking-lab",
+        "label": "Baking e materiais PBR"
+      },
+      {
+        "slug": "benchmark-lab",
+        "label": "Benchmarks e regressão"
+      }
+    ]
+  },
+  {
     "group": "Evolução",
     "pages": [
       {
@@ -60,6 +102,10 @@
       {
         "slug": "references",
         "label": "Fontes e estudos"
+      },
+      {
+        "slug": "dependencies",
+        "label": "Dependências e licenças"
       }
     ]
   }

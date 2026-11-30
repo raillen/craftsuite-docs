@@ -76,3 +76,7 @@ Rasterizar geometria no espaço UV, interpolar posição/normal/tangente e avali
 ## Ferramentas
 
 [glslViewer](https://github.com/patriciogonzalezvivo/glslViewer), [glslCanvas](https://github.com/patriciogonzalezvivo/glslCanvas), [glslEditor](https://github.com/patriciogonzalezvivo/glslEditor), [The Book of Shaders](https://github.com/patriciogonzalezvivo/thebookofshaders), [Shader Studio](https://github.com/void032/shader-studio). Ver [qualidade](quality.md) para testes de exportação. Licenças são indicações históricas, não auditoria.
+
+## Aprofundamento v0.2
+
+[Laboratório PBR e baking UV](baking-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.

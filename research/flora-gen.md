@@ -79,3 +79,7 @@ LOD0: folhas/órgãos e junções detalhadas. LOD1: sprays e subconjunto determi
 | FLORA-05 | P1 botânica por silhueta | Matriz idade, estação, saúde, espécies, seeds |
 
 [Qualidade e orçamento](quality.md) · [Geometria](geometry.md) · [Materiais](materials.md).
+
+## Aprofundamento v0.2
+
+[Laboratório de crescimento e impostores](flora-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
