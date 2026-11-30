@@ -72,6 +72,16 @@ class SiteTests(unittest.TestCase):
         for i in range(1, 21):
             self.assertIn(f"DOC-{i:02}", backlog)
 
+    def test_project_bundles(self):
+        bundles = json.loads((DIST / "project-bundles.json").read_text(encoding="utf-8"))
+        self.assertEqual({b["project"] for b in bundles}, {"propcraft", "polycraft", "flora-gen", "charscraft"})
+        for b in bundles:
+            text = (DIST / b["markdown"]).read_text(encoding="utf-8")
+            self.assertIn(b["project"], text)
+            for section in b["sections"]:
+                self.assertIn((SOURCE / (section + ".md")).read_text(encoding="utf-8"), text)
+            self.assertIn(b["markdown"], (DIST / "llms.txt").read_text(encoding="utf-8"))
+
     def test_llm_index(self):
         index = (DIST / "llms.txt").read_text(encoding="utf-8")
         for page in self.pages:

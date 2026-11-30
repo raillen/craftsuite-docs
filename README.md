@@ -41,3 +41,9 @@ Edite research/*.md, acrescente figuras locais em research/assets/ e registre no
 Tema claro padrão, independente do sistema operacional; botão Tema escuro com preferência local persistente. O script é opcional: sem JavaScript, o HTML permanece claro e legível. Testes de tema: `node --test tests/theme.test.cjs` (Node 22).
 
 [Backlog permanente de documentação](research/documentation-backlog.md) · [Malhas](research/algorithms-mesh.md) · [Amostragem](research/algorithms-sampling.md) · [GLSL](research/algorithms-glsl.md) · [Água](research/algorithms-water.md) · [LOD](research/algorithms-lod.md).
+
+## v0.4–v0.9
+
+[Materiais](research/material-catalog.md) · [Arte](research/art-direction.md) · [Props](research/spec-props.md) · [Arquitetura](research/spec-buildings.md) · [Flora](research/spec-flora.md) · [Personagens](research/spec-characters.md) · [GPU](research/gpu-architecture.md) · [Demos](research/demo-gallery.md) · [Validação](research/validation-suite.md) · [Integração](research/integration-contracts.md) · [Agentes](research/agent-workflow.md).
+
+O build gera também quatro pacotes Markdown de contexto (propcraft-full.md, polycraft-full.md, flora-gen-full.md, charscraft-full.md) e project-bundles.json. Testes: `node --test tests/theme.test.cjs tests/reference.test.mjs`; `node scripts/benchmark.mjs`; `glslangValidator -l research/assets/shaders/fullscreen.vert research/assets/shaders/tile.frag`. CI instala glslang-tools e grava microbenchmark CPU no site. Localmente o JSON de benchmark é placeholder até rodar o script. Nenhum resultado dos produtos é inventado.

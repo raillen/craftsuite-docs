@@ -62,3 +62,7 @@ Ferramentas: [Playwright](https://github.com/microsoft/playwright), [fast-check]
 ## Enciclopédia v0.3
 
 [LOD e otimização](algorithms-lod.md).
+
+## Aprofundamento v0.4–v0.9
+
+[Arte](art-direction.md) · [Exportação](export-matrix.md) · [Validação](validation-suite.md). Ver também [backlog editorial](documentation-backlog.md).

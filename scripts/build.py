@@ -63,12 +63,27 @@ def build():
     shutil.copytree(SOURCE / "assets", DIST / "assets")
     shutil.copyfile(CSS, DIST / "style.css")
     shutil.copyfile(ROOT / "site" / "theme.js", DIST / "theme.js")
+    project_sections = {"propcraft": ["propcraft", "prop-lab", "spec-props"], "polycraft": ["polycraft", "poly-lab", "spec-buildings"], "flora-gen": ["flora-gen", "flora-lab", "spec-flora"], "charscraft": ["charscraft", "hair-lab", "character-lab", "spec-characters"]}
+    own_sections = {s for sections in project_sections.values() for s in sections}
+    common = [s for s in slugs if s not in own_sections and s != "index"]
+    bundle_index = []
+    for project, own in project_sections.items():
+        filename = f"{project}-full.md"
+        sections = own + common
+        prefix = f"# CraftSuite Docs — contexto de {project}\n\nPacote gerado; inclui capítulos do projeto e pesquisa transversal. Propostas não equivalem a implementação.\n\n"
+        (DIST / filename).write_text(prefix + "\n\n---\n\n".join(docs[s] for s in sections), encoding="utf-8")
+        bundle_index.append({"project": project, "markdown": filename, "sections": sections})
+    (DIST / "project-bundles.json").write_text(json.dumps(bundle_index, ensure_ascii=False, indent=2), encoding="utf-8")
     index = ["# CraftSuite Docs", "", "> Pesquisa procedural 3D em português. Markdown canônico; propostas não são implementações.", ""]
     for group in groups:
         index += ["## " + group["group"], ""]
         for page in group["pages"]:
             index.append(f'- [{page["label"]}]({BASE}{page["slug"]}.md)')
         index.append("")
+    index += ["## Contexto por projeto", ""]
+    for item in bundle_index:
+        index.append(f'- [{item["project"]}]({BASE}{item["markdown"]})')
+    index += ["", f"- [Manifesto de pacotes]({BASE}project-bundles.json)", ""]
     index += ["## Contexto integral", "", f"- [Todos os documentos]({BASE}llms-full.txt)", ""]
     (DIST / "llms.txt").write_text("\n".join(index), encoding="utf-8")
     (DIST / "llms-full.txt").write_text("\n\n---\n\n".join(docs.values()), encoding="utf-8")
@@ -93,6 +108,7 @@ def build():
         if pos + 1 < len(slugs):
             pager.append(f'<a href="{slugs[pos+1]}.html" rel="next">{escape(pages[pos+1]["label"])} →</a>')
         title = source.splitlines()[0].removeprefix("# ")
+        bundle_link = f'<a class="download" href="{slug}-full.md" download="{slug}-full.md">Pesquisa completa do projeto ↓</a>' if slug in project_sections else ""
         html = f"""<!doctype html>
 <html lang="pt-BR" data-theme="light">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -110,7 +126,7 @@ def build():
 <div class="layout">
 <aside class="sidebar"><nav aria-label="Documentação">{''.join(nav)}</nav></aside>
 <main id="content" tabindex="-1">
-<div class="toolbar"><span>Pesquisa técnica · base versionada</span><a class="download" href="{slug}.md" download="{slug}.md">Baixar Markdown ↓</a><a href="{slug}.md">Ler fonte</a></div>
+<div class="toolbar"><span>Pesquisa técnica · base versionada</span><a class="download" href="{slug}.md" download="{slug}.md">Baixar Markdown ↓</a>{bundle_link}<a href="{slug}.md">Ler fonte</a></div>
 <nav class="toc" aria-label="Nesta página"><strong>Nesta página</strong><ul>{toc}</ul></nav>
 <article>{article}</article>
 <nav class="pager" aria-label="Páginas adjacentes">{''.join(pager)}</nav>
@@ -118,7 +134,7 @@ def build():
 </main></div></body></html>"""
         (DIST / f"{slug}.html").write_text(html, encoding="utf-8")
         manifest.append({"id": slug, "title": title, "html": f"{slug}.html", "markdown": f"{slug}.md", "headings": [{"id": i, "title": t} for _, i, t in headings]})
-    (DIST / "manifest.json").write_text(json.dumps({"schemaVersion": 1, "language": "pt-BR", "pages": manifest}, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DIST / "manifest.json").write_text(json.dumps({"schemaVersion": 1, "language": "pt-BR", "pages": manifest, "projectBundles": bundle_index}, ensure_ascii=False, indent=2), encoding="utf-8")
     urls = "".join(f"<url><loc>{xml_escape(BASE + slug + '.html')}</loc></url>" for slug in slugs)
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + urls + '</urlset>', encoding="utf-8")
     (DIST / ".nojekyll").touch()

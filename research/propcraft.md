@@ -65,3 +65,7 @@ Registrar seeds extremas e típicas; verificar movimentos de portas, apoio e con
 ## Aprofundamento v0.2
 
 [Laboratório de modelagem paramétrica](prop-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
+
+## Aprofundamento v0.4–v0.9
+
+[Especificações de famílias](spec-props.md). Ver também [backlog editorial](documentation-backlog.md).

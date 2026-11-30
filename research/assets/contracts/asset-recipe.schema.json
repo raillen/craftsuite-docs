@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raillen.github.io/craftsuite-docs/assets/contracts/asset-recipe.schema.json",
+  "title": "CraftSuite proposed AssetRecipe v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "generatorId",
+    "generatorVersion",
+    "seed",
+    "style",
+    "lod",
+    "parameters"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "generatorId": {
+      "enum": [
+        "propcraft",
+        "polycraft",
+        "flora-gen",
+        "charscraft"
+      ]
+    },
+    "generatorVersion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "seed": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "style": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "lod": {
+      "enum": [
+        0,
+        1,
+        2
+      ]
+    },
+    "parameters": {
+      "type": "object"
+    }
+  }
+}

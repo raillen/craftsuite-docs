@@ -83,3 +83,7 @@ LOD0: folhas/órgãos e junções detalhadas. LOD1: sprays e subconjunto determi
 ## Aprofundamento v0.2
 
 [Laboratório de crescimento e impostores](flora-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
+
+## Aprofundamento v0.4–v0.9
+
+[Atlas de modelos](spec-flora.md). Ver também [backlog editorial](documentation-backlog.md).

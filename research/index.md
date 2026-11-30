@@ -54,3 +54,43 @@ Todos os laboratórios são propostas de experimentos; não relatam implementaç
 [Malhas e curvas](algorithms-mesh.md) · [Seeds e amostragem](algorithms-sampling.md) · [GLSL](algorithms-glsl.md) · [Água Gerstner](algorithms-water.md) · [LOD e otimização](algorithms-lod.md).
 
 Consulte sempre o [backlog de documentação](documentation-backlog.md) para saber quais assuntos ainda precisam ser adicionados. Exemplos originais são didáticos, não testes executados nos produtos.
+
+## Versões v0.4–v0.9
+
+### v0.4 — Enciclopédia de materiais
+- [Catálogo de materiais](material-catalog.md)
+- [Madeira, pedra e construção](materials-surfaces.md)
+- [Metais, polímeros e vidro](materials-hard.md)
+- [Tecidos, pele, cabelo e flora](materials-organic.md)
+- [Receitas e portabilidade](materials-recipes.md)
+
+### v0.5 — Direção artística
+- [Linguagem e estilos](art-direction.md)
+- [Paletas e iluminação](art-palette.md)
+- [Atlas e composição](art-composition.md)
+
+### v0.6 — Especificações de modelos
+- [PropCraft · famílias](spec-props.md)
+- [PolyCraft · famílias](spec-buildings.md)
+- [FloraGen · atlas botânico](spec-flora.md)
+- [CharsCraft · corpo, cabelo e roupas](spec-characters.md)
+
+### v0.7 — Infraestrutura e exportação
+- [Arquitetura de backends](gpu-architecture.md)
+- [WebGL2 e shaders](gpu-webgl.md)
+- [WebGPU e compute](gpu-webgpu.md)
+- [WASM, workers e memória](gpu-workers.md)
+- [FFT, fluidos e ambientes](environment-advanced.md)
+- [Compatibilidade de exportação](export-matrix.md)
+
+### v0.8 — Demos e validação
+- [Laboratório interativo](demo-gallery.md)
+- [Testes e benchmarks](validation-suite.md)
+
+### v0.9 — Integração e agentes
+- [Contratos compartilhados](integration-contracts.md)
+- [Composição de cenas](integration-scenes.md)
+- [API e MCP](agent-api.md)
+- [Playbook de agentes](agent-workflow.md)
+
+[Manifesto de pacotes por projeto](project-bundles.json) contém os quatro Markdown integrais, além do índice LLM. As demos são referências executáveis da documentação e não renders dos produtos. Consulte o [backlog](documentation-backlog.md) para lacunas remanescentes.

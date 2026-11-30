@@ -1,0 +1,5 @@
+{
+  "scope": "documentation reference CPU only",
+  "status": "not-run",
+  "note": "Placeholder for local build; CI replaces this file with actual measurements."
+}

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.9.0 — 2026-11-30
+
+- v0.4: catálogo de 32 materiais, receitas, parâmetros e PBR por família; swatches originais.
+- v0.5: seis perfis artísticos, paletas, iluminação, composição e referências visuais.
+- v0.6: especificações de famílias de modelos dos quatro projetos.
+- v0.7: CPU/WASM/WebGL2/WebGPU, ambientes avançados, exportação e shaders completos.
+- v0.8: quatro demos CPU, testes numéricos, validação GLSL offline, microbenchmark CPU com JSON no CI.
+- v0.9: contratos propostos JSON Schema, exemplos, composição, API/MCP e playbook; quatro bundles Markdown de contexto.
+- Backlog editorial atualizado, links cruzados e light mode preservado. Não foram executados os quatro produtos; testes e benchmark referem-se à documentação.
+
 ## 0.3.0 — 2026-11-30
 
 - Enciclopédia inicial com cinco capítulos: malhas/perfis/sweeps, seeds/amostragem, GLSL/texturas, Gerstner e LOD/otimização. Exemplos TypeScript/GLSL originais, não compilados nos produtos.

@@ -81,3 +81,7 @@ Dobras: pipe (gravidade), zigzag (cotovelo/joelho), spiral (torção), diaper (e
 ## Aprofundamento v0.2
 
 [Laboratório de cabelos](hair-lab.md) · [Anatomia, vestuário e rig](character-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
+
+## Aprofundamento v0.4–v0.9
+
+[Especificações de personagens](spec-characters.md). Ver também [backlog editorial](documentation-backlog.md).

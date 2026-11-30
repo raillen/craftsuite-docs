@@ -84,3 +84,7 @@ Rasterizar geometria no espaço UV, interpolar posição/normal/tangente e avali
 ## Enciclopédia v0.3
 
 [Funções GLSL e texturas](algorithms-glsl.md).
+
+## Aprofundamento v0.4–v0.9
+
+[Catálogo e receitas](material-catalog.md). Ver também [backlog editorial](documentation-backlog.md).

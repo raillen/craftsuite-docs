@@ -28,3 +28,7 @@ Leia o laboratório relevante (prop-lab, poly-lab, flora-lab, hair-lab, characte
 ## Backlog editorial e apresentação
 
 Atualize research/documentation-backlog.md e CHANGELOG.md a cada revisão. A resposta de entrega deve incluir tabela do que ainda precisa ser documentado, com prioridade, estado e entregável faltante. Não confundir cobertura documental com implementação dos produtos. Tema claro deve permanecer padrão, independente de prefers-color-scheme; tema escuro somente por escolha explícita. O conteúdo e links devem funcionar sem JS; o script do tema é opcional. Rode também `node --test tests/theme.test.cjs` ao alterar o tema.
+
+## v0.4–v0.9
+
+Materiais: material-catalog; estilos: art-direction; modelos: spec-props/spec-buildings/spec-flora/spec-characters; backend: gpu-architecture; testes: validation-suite; integração: integration-contracts/integration-scenes/agent-api/agent-workflow. Use pacotes de contexto por projeto no llms.txt ou manifest project-bundles.json. Schemas em research/assets/contracts são propostos, não API ativa; validar exemplos e não chamar operações inexistentes. Demos são CPU e não produtos. Ao modificar código de referência rode node --test tests/theme.test.cjs tests/reference.test.mjs; compile os shaders offline com glslangValidator e informe limitações. Não publicar benchmarks inventados.

@@ -85,3 +85,13 @@ Verificação de licença e teste de integração continuam pendentes por depend
 - [Meshoptimizer JS](https://github.com/zeux/meshoptimizer/blob/master/js/README.md): simplifyWithAttributes; [guia](algorithms-lod.md).
 - [Three.js BufferGeometry](https://threejs.org/docs/pages/BufferGeometry.html): buffers e tangentes MikkTSpace.
 - [KHR_materials_anisotropy](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_anisotropy/README.md): material direcional e requisitos de tangente; conferir suporte do exportador e renderer.
+
+## Fontes complementares v0.4–v0.9
+
+- [Filament PBR](https://google.github.io/filament/main/filament.html) e [Material Properties](https://google.github.io/filament/notes/material_properties.html): parâmetros e modelos de materiais.
+- [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) e [galeria](https://github.khronos.org/glTF-Assets/): fixtures e extensões; licenças individuais.
+- [WebGPU spec](https://gpuweb.github.io/gpuweb/), [WGSL](https://gpuweb.github.io/gpuweb/wgsl/), [WebGL2](https://registry.khronos.org/webgl/specs/latest/2.0/): capacidades e limites.
+- [Tessendorf](https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf), [GPU Gems fluid simulation](https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu), [Bruneton atmospheric scattering](https://github.com/ebruneton/precomputed_atmospheric_scattering).
+- [JSON Schema 2020-12](https://json-schema.org/draft/2020-12/schema), [RFC 8785](https://www.rfc-editor.org/rfc/rfc8785), [MCP specification](https://modelcontextprotocol.io/specification/), [MCP TypeScript SDK](https://ts.sdk.modelcontextprotocol.io/): contratos e ferramentas.
+
+Ver [catálogo](material-catalog.md), [arte](art-direction.md), [backend](gpu-architecture.md) e [integração](integration-contracts.md). Referências não equivalem a dependências aprovadas; links e licenças externas não foram integralmente auditados.

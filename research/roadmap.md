@@ -60,3 +60,7 @@ Ordem qualitativa da pesquisa anterior (sem benchmark): Infinigen, Manifold, Mat
 ## Backlog editorial
 
 O [backlog de documentação](documentation-backlog.md) acompanha lacunas de pesquisa separadamente das tarefas de implementação CORE, PROP, POLY, FLORA e CHAR. Atualizar a cada entrega.
+
+## Integração v0.9
+
+[Contratos](integration-contracts.md) · [Composição](integration-scenes.md) · [API/MCP](agent-api.md) · [Playbook](agent-workflow.md). O [backlog editorial](documentation-backlog.md) separa cobertura da documentação de execução dos produtos. Nenhum servidor MCP ou integração foi implantado por esta revisão.

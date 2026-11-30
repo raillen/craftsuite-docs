@@ -122,6 +122,132 @@
     ]
   },
   {
+    "group": "v0.4 · Enciclopédia de materiais",
+    "pages": [
+      {
+        "slug": "material-catalog",
+        "label": "Catálogo de materiais"
+      },
+      {
+        "slug": "materials-surfaces",
+        "label": "Madeira, pedra e construção"
+      },
+      {
+        "slug": "materials-hard",
+        "label": "Metais, polímeros e vidro"
+      },
+      {
+        "slug": "materials-organic",
+        "label": "Tecidos, pele, cabelo e flora"
+      },
+      {
+        "slug": "materials-recipes",
+        "label": "Receitas e portabilidade"
+      }
+    ]
+  },
+  {
+    "group": "v0.5 · Direção artística",
+    "pages": [
+      {
+        "slug": "art-direction",
+        "label": "Linguagem e estilos"
+      },
+      {
+        "slug": "art-palette",
+        "label": "Paletas e iluminação"
+      },
+      {
+        "slug": "art-composition",
+        "label": "Atlas e composição"
+      }
+    ]
+  },
+  {
+    "group": "v0.6 · Especificações de modelos",
+    "pages": [
+      {
+        "slug": "spec-props",
+        "label": "PropCraft · famílias"
+      },
+      {
+        "slug": "spec-buildings",
+        "label": "PolyCraft · famílias"
+      },
+      {
+        "slug": "spec-flora",
+        "label": "FloraGen · atlas botânico"
+      },
+      {
+        "slug": "spec-characters",
+        "label": "CharsCraft · corpo, cabelo e roupas"
+      }
+    ]
+  },
+  {
+    "group": "v0.7 · Infraestrutura e exportação",
+    "pages": [
+      {
+        "slug": "gpu-architecture",
+        "label": "Arquitetura de backends"
+      },
+      {
+        "slug": "gpu-webgl",
+        "label": "WebGL2 e shaders"
+      },
+      {
+        "slug": "gpu-webgpu",
+        "label": "WebGPU e compute"
+      },
+      {
+        "slug": "gpu-workers",
+        "label": "WASM, workers e memória"
+      },
+      {
+        "slug": "environment-advanced",
+        "label": "FFT, fluidos e ambientes"
+      },
+      {
+        "slug": "export-matrix",
+        "label": "Compatibilidade de exportação"
+      }
+    ]
+  },
+  {
+    "group": "v0.8 · Demos e validação",
+    "pages": [
+      {
+        "slug": "demo-gallery",
+        "label": "Laboratório interativo"
+      },
+      {
+        "slug": "validation-suite",
+        "label": "Testes e benchmarks"
+      }
+    ]
+  },
+  {
+    "group": "v0.9 · Integração e agentes",
+    "pages": [
+      {
+        "slug": "integration-contracts",
+        "label": "Contratos compartilhados"
+      },
+      {
+        "slug": "integration-scenes",
+        "label": "Composição de cenas"
+      },
+      {
+        "slug": "agent-api",
+        "label": "API e MCP"
+      },
+      {
+        "slug": "agent-workflow",
+        "label": "Playbook de agentes"
+      }
+    ]
+  },
+  {
     "group": "Evolução",
     "pages": [
       {

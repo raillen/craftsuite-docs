@@ -45,3 +45,7 @@ Aplicações: jardins do PolyCraft, plantas aquáticas do FloraGen, fontes e rec
 ## Enciclopédia v0.3
 
 [Água procedural e Gerstner](algorithms-water.md).
+
+## Aprofundamento v0.4–v0.9
+
+[Ambientes avançados](environment-advanced.md). Ver também [backlog editorial](documentation-backlog.md).

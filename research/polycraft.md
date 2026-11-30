@@ -70,3 +70,7 @@ A revisão anterior não substitui o backlog real. Conservar API/agent control e
 [Laboratório de gramáticas e coberturas](poly-lab.md). Propostas com pseudocódigo, testes e critérios de aceite; não resultados medidos.
 
 **Atualização Clipper2:** o repositório original foi arquivado; usar [PolyClipping/Clipper2](https://github.com/PolyClipping/Clipper2) como referência de manutenção, verificar wrapper web. Ver [registro de dependências](dependencies.md).
+
+## Aprofundamento v0.4–v0.9
+
+[Especificações de famílias](spec-buildings.md). Ver também [backlog editorial](documentation-backlog.md).
